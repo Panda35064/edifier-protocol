@@ -666,6 +666,50 @@
 | `getWifiSpeakerSongListTypes()Ljava/util/List;` | - | 11 |
 | `getWifiSpeakerSongPlayModes()Ljava/util/List;` | - | 25 |
 
+### 4.3 高清音频编码 (`0x91/0x92`)、双设备连接 (`0x7C/0x7D`) 与设备异常 (`0x16`) 精确线协议
+
+#### 4.3.1 高清音频编码 (`0xEC 0x91` 查询 / `0xEC 0x92` 设置，`HighDefinitionAudioCodecCodec`)
+- **线格式随分组类型动态变化**（务必按 `groupIndex = payload[0]` 查表决定长度）：
+  - **纯 LDAC 组**（`G4, G8, G9, G12, G14, G15, G16, G17`）：**2 字节** `[groupIndex, ldacMode]`
+  - **纯 LHDC 组**（`G7, G10, G13, G18`）：**2 字节** `[groupIndex, lhdcMode]`
+  - **双编码组 `LdacAndLhdc`**（`G1, G2, G3, G5, G6, G11`）：**必须为 3 字节** `[groupIndex, ldacMode, lhdcMode]`（开启其中一种编码时，另一槽位必须置 `0x00`；发 2 字节会导致 `lhdcMode` 错位落入 `ldacMode` 槽位）
+- **LDAC 档位值 (`LdacStyle01`)**：`0 = 关闭 LDAC`，`1 = 44.1 / 48 kHz`，`2 = 96 kHz`
+- **LHDC 档位值**：`0 = 关闭 LHDC`，`1 = 48 kHz`（或 `44.1/48 kHz` / `48 kHz / 400 kbps`），`2 = 96 kHz`（或 `96 kHz / 500 kbps`），`3 = 192 kHz`（或 `192 kHz / 900 kbps`，`G11` 仅 0..2 三档）
+- **18 组硬件生效行为 (`HDDescription`)**：
+
+| 组号 (`groupIndex`) | 支持编码 | 硬件生效行为 (`HDDescription`) | 说明 |
+|---|---|---|---|
+| `G1` | LDAC + LHDC (`48k/96k/192k`) | `ProductRepair` | 生效后断连并**进入蓝牙配对状态** |
+| `G2` | LDAC + LHDC (`44.1·48k/96k/192k`) | `ProductReconnect` | 生效后短暂重连 |
+| `G3` | LDAC + LHDC (`400k/500k/900kbps`) | `ProductReconnect` | 生效后短暂重连 |
+| `G4, G9, G12, G14..G17` | 仅 LDAC | `ProductReconnect` | 生效后短暂重连（如 `Fit900NB Turbo` 为 `G17`） |
+| **`G5, G6`** | LDAC + LHDC (`48k/96k/192k`) | **`ProductRepairAndCloseMultiConnection`** | 生效后**进入蓝牙配对状态，并暂时关闭双设备连接**（如 `W820NB臻品版` 为 `G5`） |
+| **`G7`** | 仅 LHDC (`48k/96k/192k`) | **`ProductRepairAndCloseMultiConnection`** | 生效后进入蓝牙配对状态，并暂时关闭双设备连接 |
+| **`G8`** | 仅 LDAC | **`ProductRepairAndCloseMultiConnection`** | 生效后进入蓝牙配对状态，并暂时关闭双设备连接 |
+| `G10` | 仅 LHDC (`48k/96k/192k`) | `ProductReconnect` | 生效后短暂重连 |
+| **`G11`** | LDAC + LHDC (`44.1·48k/96k`) | **`ProductRepair`** | 生效后进入蓝牙配对状态 |
+| `G13, G18` | 仅 LHDC (`44.1·48k/96k/192k`) | `ProductReconnect` | 生效后短暂重连 |
+
+#### 4.3.2 双设备连接 (`0xEC 0x7C` 查询 / `0xEC 0x7D` 设置，`MultipointConnectionStateOption`)
+- **Legacy 1 字节格式**：`[state]`，`1 = 关闭`，`2 = 开启`（默认需重启蓝牙且与高清编码互斥）。
+- **Indexed 2 字节格式**：`[index, state]`，`state` 为 `0 = 关闭`，`1 = 开启`；设置时须回传同一 `index`：
+
+| `index` | `isRestartBluetoothRequired`（切换后需重启进配对） | `isMutuallyExclusiveWithHighDefinitionAudio`（与 LDAC/LHDC 互斥） |
+|---:|:---:|:---:|
+| `0` | **是** | **是** |
+| `1` | 否（仅重连） | **是** |
+| `2` | **是** | 否（可共存，高码率可能卡顿） |
+| `3` | 否（仅重连） | 否（可共存） |
+
+#### 4.3.3 设备异常上报 (`0xEC 0x16`，`DeviceExceptionReport`)
+- 常见单字节错误码（`payload[0]`）：
+  - `0x01`：仅在双耳均在线情况下可用
+  - `0x02`：请将一只耳机放入充电盒
+  - `0x03`：连接状态下无法开启该功能
+  - `0x04`：**双设备连接开启时无法开启高清音频编码**（互斥拦截）
+  - `0x07`：空间音频模式下不支持调整 EQ
+  - `0x08`：**当前功能与高清音频编码互斥，需先关闭 LDAC / LHDC 后重试**（关闭后设备重启/重连）
+
 ---
 
 ## 5. EC v8.5.8 全量 359 款设备分类与能力矩阵
