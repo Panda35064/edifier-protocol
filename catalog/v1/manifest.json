@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:47:30Z",
+  "updated_at": "2026-12-26T06:52:46Z",
   "product_count": 359,
   "series_count": 21,
-  "products_sha256": "55cac16e111c86fa541158c30bbbb142d6b6371fdc96e522f9f4882384e9152c",
+  "products_sha256": "5652ff8acdd39f952a665bf3476c8f27e41e377e151c43388d738586bde91380",
   "series_sha256": "f9ad02951c7c0a2e146a1f06a2b6967c156bca3c592b3324113e2af1ac430daa",
   "ble_filters_sha256": "404b889eb76fb176316dcad6d66103085fc27b865be2778a86a594caaee0d893"
 }
