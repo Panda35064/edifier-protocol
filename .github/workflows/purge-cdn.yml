@@ -1,0 +1,21 @@
+name: Purge jsDelivr CDN Cache
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'catalog/v1/**'
+  workflow_dispatch:
+
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Purge catalog/v1 files on jsDelivr
+        run: |
+          for file in manifest.json products.json series.json ble_filters.json; do
+            echo "Purging catalog/v1/$file"
+            curl -fsSL "https://purge.jsdelivr.net/gh/Panda35064/edifier-protocol@main/catalog/v1/$file" || true
+            echo ""
+          done

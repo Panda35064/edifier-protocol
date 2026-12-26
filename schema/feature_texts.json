@@ -1,0 +1,2497 @@
+{
+  "total_arsc_strings": 4049,
+  "d8_core_feature_texts": [
+    {
+      "d8_pos": "p[0] bit 0..3",
+      "field": "ncGroupIndex / isSupportNc",
+      "key": "setting_cs_noise_cancellation_mode",
+      "zh": "降噪模式",
+      "en": "Noise Control"
+    },
+    {
+      "d8_pos": "p[2] bit 0",
+      "field": "isSupportGetBluetoothName",
+      "key": "device_name_",
+      "zh": "设备名称",
+      "en": "Device name"
+    },
+    {
+      "d8_pos": "p[4] bit 0",
+      "field": "isSupportGetBluetoothMac",
+      "key": "-",
+      "zh": "-",
+      "en": "-"
+    },
+    {
+      "d8_pos": "p[5] bit 0",
+      "field": "isSupportGetDeviceVersion",
+      "key": "device_version",
+      "zh": "固件版本",
+      "en": "Firmware version"
+    },
+    {
+      "d8_pos": "p[6] bit 0",
+      "field": "isSupportDisconnectA2dp",
+      "key": "menu_dis_ble",
+      "zh": "断开蓝牙",
+      "en": "Disconnect Bluetooth"
+    },
+    {
+      "d8_pos": "p[7] bit 0",
+      "field": "isSupportRepair",
+      "key": "dig_repair_title",
+      "zh": "重新配对",
+      "en": "Re-pair"
+    },
+    {
+      "d8_pos": "p[8] bit 0",
+      "field": "isSupportAutoShutdownWithoutAudioInput",
+      "key": "-",
+      "zh": "-",
+      "en": "-"
+    },
+    {
+      "d8_pos": "p[9]",
+      "field": "timerShutdownGroupIndex / isSupportTimerShutdown",
+      "key": "frame_timer_off",
+      "zh": "定时关机",
+      "en": "Shutdown timer"
+    },
+    {
+      "d8_pos": "p[10] bit 0",
+      "field": "isSupportShutdown",
+      "key": "frame_speaker_off",
+      "zh": "音箱关机",
+      "en": "Power off"
+    },
+    {
+      "d8_pos": "p[11] bit 0",
+      "field": "isSupportShowManual",
+      "key": "menu_manual",
+      "zh": "用户手册",
+      "en": "User manual"
+    },
+    {
+      "d8_pos": "p[13]",
+      "field": "eqGroupIndex",
+      "key": "-",
+      "zh": "-",
+      "en": "-"
+    },
+    {
+      "d8_pos": "p[15] bit 7",
+      "field": "isSupportShake",
+      "key": "menu_shake",
+      "zh": "震动设置",
+      "en": "Vibration setting"
+    },
+    {
+      "d8_pos": "p[16]",
+      "field": "tap",
+      "key": "-",
+      "zh": "-",
+      "en": "-"
+    },
+    {
+      "d8_pos": "p[17] bit 1",
+      "field": "isSupportBeepSwitchSettings",
+      "key": "menu_sound",
+      "zh": "提示音",
+      "en": "Prompt tone"
+    },
+    {
+      "d8_pos": "p[17] bit 2",
+      "field": "isSupportInEarDetectionSettings",
+      "key": "menu_inear",
+      "zh": "佩戴检测",
+      "en": "Wearing \n detection"
+    },
+    {
+      "d8_pos": "p[17] bit 3",
+      "field": "isSupportTapSensitiveSettings",
+      "key": "tap_sensitivity",
+      "zh": "敲击灵敏度",
+      "en": "Tap sensitivity"
+    },
+    {
+      "d8_pos": "p[17] bit 4",
+      "field": "isSupportBeepVolumeSettings",
+      "key": "voice_level_setting",
+      "zh": "耳机提示音量",
+      "en": "Prompt volume"
+    },
+    {
+      "d8_pos": "p[17] bit 5",
+      "field": "isSupportDeviceResetSettings",
+      "key": "restore_factory",
+      "zh": "恢复出厂设置",
+      "en": "Factory settings"
+    },
+    {
+      "d8_pos": "p[17] bit 6",
+      "field": "isSupportScene",
+      "key": "setting_cs_sound_mode",
+      "zh": "场景模式",
+      "en": "Sound Modes"
+    },
+    {
+      "d8_pos": "p[18] bit 0",
+      "field": "isSupportWearingFitDetection",
+      "key": "compactness",
+      "zh": "耳机佩戴贴合度检测",
+      "en": "Fit detection"
+    },
+    {
+      "d8_pos": "p[18] bit 1",
+      "field": "isSupportLHDC",
+      "key": "lhdc",
+      "zh": "LHDC",
+      "en": "LHDC"
+    },
+    {
+      "d8_pos": "p[18] bit 2",
+      "field": "isSupportLDAC",
+      "key": "ldac",
+      "zh": "LDAC",
+      "en": "LDAC"
+    },
+    {
+      "d8_pos": "p[18] bit 4",
+      "field": "isSupportAntiWindNoiseSettings",
+      "key": "-",
+      "zh": "-",
+      "en": "-"
+    },
+    {
+      "d8_pos": "p[18] bit 6",
+      "field": "isSupportClearPairingRecord",
+      "key": "-",
+      "zh": "-",
+      "en": "-"
+    },
+    {
+      "d8_pos": "p[19] bit 7",
+      "field": "isSupportAmbientLight",
+      "key": "ambient_light_switch",
+      "zh": "氛围灯开关",
+      "en": "Lighting"
+    },
+    {
+      "d8_pos": "p[20] bit 0",
+      "field": "isSupportSoundSpace",
+      "key": "setting_cs_spatial_audio_2",
+      "zh": "空间音效",
+      "en": "Spatial sound"
+    },
+    {
+      "d8_pos": "p[20] bit 4",
+      "field": "isSupportHearingProtection",
+      "key": "hearing_protection",
+      "zh": "听力呵护",
+      "en": "Safe volume"
+    },
+    {
+      "d8_pos": "p[20] bit 7",
+      "field": "isSupportMultiConnection",
+      "key": "double_device_connect",
+      "zh": "双设备连接",
+      "en": "Dual-device connection"
+    },
+    {
+      "d8_pos": "p[21] bit 0",
+      "field": "isSupportTimeCalibration",
+      "key": "time_calibration",
+      "zh": "时间校准",
+      "en": "Clock synchronization"
+    },
+    {
+      "d8_pos": "p[22] bit 0",
+      "field": "isSupportHdAudioCodec",
+      "key": "hd_audio_codec",
+      "zh": "高清音频编解码",
+      "en": "HD audio codec"
+    },
+    {
+      "d8_pos": "p[22] bit 5",
+      "field": "isSupportHealthyTip",
+      "key": "healthy_tip",
+      "zh": "健康使用提醒",
+      "en": "Break timer"
+    },
+    {
+      "d8_pos": "p[22] bit 6",
+      "field": "isSupportBluetoothPairRecord",
+      "key": "bt_connect_log_title",
+      "zh": "蓝牙配对记录",
+      "en": "Bluetooth devices"
+    },
+    {
+      "d8_pos": "p[23] bit 1",
+      "field": "isSupportMic",
+      "key": "mic_setting",
+      "zh": "麦克风设置",
+      "en": "麦克风设置"
+    },
+    {
+      "d8_pos": "p[25] bit 6",
+      "field": "isSupportSmartNoTakeOff",
+      "key": "smart_no_take_off",
+      "zh": "智能免摘",
+      "en": "Touch-to-Chat"
+    },
+    {
+      "d8_pos": "p[29] bit 5",
+      "field": "isSupportDolbyAudio",
+      "key": "-",
+      "zh": "-",
+      "en": "-"
+    },
+    {
+      "d8_pos": "p[30] bit 2",
+      "field": "isSupportGestureLearning",
+      "key": "gesture_learning",
+      "zh": "手势学习",
+      "en": "Gesture Tutorial"
+    }
+  ],
+  "setting_categories": [
+    {
+      "cls": "SettingCategory$About",
+      "key": "setting_about_earphone",
+      "zh": "关于耳机",
+      "en": "About Device"
+    },
+    {
+      "cls": "SettingCategory$About",
+      "key": "setting_about_speaker",
+      "zh": "关于音箱",
+      "en": "About Device"
+    },
+    {
+      "cls": "SettingCategory$Application",
+      "key": "setting_category_application",
+      "zh": "应用",
+      "en": "Features"
+    },
+    {
+      "cls": "SettingCategory$Connection",
+      "key": "setting_connect",
+      "zh": "连接设置",
+      "en": "Connection Settings"
+    },
+    {
+      "cls": "SettingCategory$Shutdown",
+      "key": "setting_powerOff",
+      "zh": "关机设置",
+      "en": "Power Off Settings"
+    }
+  ],
+  "setting_items_lib_base": [
+    {
+      "cls": "SettingItem$AutoShutdownNoInput",
+      "key": "frame_no_audio_off",
+      "zh": "无音源输入自动关机",
+      "en": "Auto-off with no audio source"
+    },
+    {
+      "cls": "SettingItem$BluetoothAddress",
+      "key": "mac_adrress",
+      "zh": "MAC地址",
+      "en": "MAC address"
+    },
+    {
+      "cls": "SettingItem$BluetoothDisconnect",
+      "key": "menu_dis_ble",
+      "zh": "断开蓝牙",
+      "en": "Disconnect Bluetooth"
+    },
+    {
+      "cls": "SettingItem$BluetoothDoubleConnect",
+      "key": "double_device_connect",
+      "zh": "双设备连接",
+      "en": "Dual-device connection"
+    },
+    {
+      "cls": "SettingItem$BluetoothPairClear",
+      "key": "clear_pair_record",
+      "zh": "清除配对记录",
+      "en": "Clear pairing record"
+    },
+    {
+      "cls": "SettingItem$BluetoothPairRecord",
+      "key": "bt_connect_log_title",
+      "zh": "蓝牙配对记录",
+      "en": "Bluetooth devices"
+    },
+    {
+      "cls": "SettingItem$BluetoothRepair",
+      "key": "dig_repair_title",
+      "zh": "重新配对",
+      "en": "Re-pair"
+    },
+    {
+      "cls": "SettingItem$DeviceName",
+      "key": "device_name_",
+      "zh": "设备名称",
+      "en": "Device name"
+    },
+    {
+      "cls": "SettingItem$Drainage",
+      "key": "drainage_option",
+      "zh": "排水功能",
+      "en": "Drainage feature"
+    },
+    {
+      "cls": "SettingItem$EarPhoneLight",
+      "key": "tws_light",
+      "zh": "耳机提示灯光",
+      "en": "Turn off the indicator"
+    },
+    {
+      "cls": "SettingItem$EarPhoneShutdown",
+      "key": "frame_headphone_off",
+      "zh": "耳机关机",
+      "en": "Power off"
+    },
+    {
+      "cls": "SettingItem$FindHeadphones",
+      "key": "find_headphones",
+      "zh": "找回耳机",
+      "en": "Find My Product"
+    },
+    {
+      "cls": "SettingItem$FirmwareVersion",
+      "key": "device_version",
+      "zh": "固件版本",
+      "en": "Firmware version"
+    },
+    {
+      "cls": "SettingItem$FitDetection",
+      "key": "compactness",
+      "zh": "耳机佩戴贴合度检测",
+      "en": "Fit detection"
+    },
+    {
+      "cls": "SettingItem$HealthyTip",
+      "key": "healthy_tip",
+      "zh": "健康使用提醒",
+      "en": "Break timer"
+    },
+    {
+      "cls": "SettingItem$HearingProtection",
+      "key": "hearing_protection",
+      "zh": "听力呵护",
+      "en": "Safe volume"
+    },
+    {
+      "cls": "SettingItem$NoInputLight",
+      "key": "no_input_light_setting",
+      "zh": "无音源输入耳机闪灯提醒",
+      "en": "Flash without audio input"
+    },
+    {
+      "cls": "SettingItem$RestoreFactory",
+      "key": "restore_factory",
+      "zh": "恢复出厂设置",
+      "en": "Factory settings"
+    },
+    {
+      "cls": "SettingItem$TimerShutdown",
+      "key": "frame_timer_off",
+      "zh": "定时关机",
+      "en": "Shutdown timer"
+    },
+    {
+      "cls": "SettingItem$UserManual",
+      "key": "menu_manual",
+      "zh": "用户手册",
+      "en": "User manual"
+    },
+    {
+      "cls": "SettingItem$VerifyAuthenticity",
+      "key": "check_the_authenticity",
+      "zh": "查验真伪",
+      "en": "Verify product"
+    },
+    {
+      "cls": "SettingItem$WearingGuide",
+      "key": "wearing_guidelines",
+      "zh": "佩戴指引",
+      "en": "Wearing instructions"
+    }
+  ],
+  "earphone_settings_cph": [
+    {
+      "key": "menu_manual",
+      "zh": "用户手册",
+      "en": "User manual"
+    },
+    {
+      "key": "mic_setting",
+      "zh": "麦克风设置",
+      "en": "麦克风设置"
+    },
+    {
+      "key": "gesture_learning",
+      "zh": "手势学习",
+      "en": "Gesture Tutorial"
+    },
+    {
+      "key": "wearing_guidelines",
+      "zh": "佩戴指引",
+      "en": "Wearing instructions"
+    },
+    {
+      "key": "bt_connect_log_title",
+      "zh": "蓝牙配对记录",
+      "en": "Bluetooth devices"
+    },
+    {
+      "key": "healthy_tip",
+      "zh": "健康使用提醒",
+      "en": "Break timer"
+    },
+    {
+      "key": "drainage_option",
+      "zh": "排水功能",
+      "en": "Drainage feature"
+    },
+    {
+      "key": "heart_rate_check",
+      "zh": "心率检测",
+      "en": "Heart rate detection"
+    },
+    {
+      "key": "blood_oxygen_check",
+      "zh": "血氧检测",
+      "en": "Blood oxygen detection"
+    },
+    {
+      "key": "wind_noise_cancel",
+      "zh": "抗风噪",
+      "en": "Wind reduction"
+    },
+    {
+      "key": "setting_cs_noise_cancellation_mode",
+      "zh": "降噪模式",
+      "en": "Noise Control"
+    },
+    {
+      "key": "voice_control",
+      "zh": "语音控制",
+      "en": "Voice control"
+    },
+    {
+      "key": "smart_no_take_off",
+      "zh": "智能免摘",
+      "en": "Touch-to-Chat"
+    },
+    {
+      "key": "app_setting_loudness_control",
+      "zh": "等响度调节",
+      "en": "等响度调节"
+    },
+    {
+      "key": "control_settings",
+      "zh": "操控设置",
+      "en": "Control settings"
+    },
+    {
+      "key": "hd_audio_codec",
+      "zh": "高清音频编解码",
+      "en": "HD audio codec"
+    },
+    {
+      "key": "ldac",
+      "zh": "LDAC",
+      "en": "LDAC"
+    },
+    {
+      "key": "lhdc",
+      "zh": "LHDC",
+      "en": "LHDC"
+    },
+    {
+      "key": "menu_inear_",
+      "zh": "佩戴检测",
+      "en": "Wearing detection"
+    },
+    {
+      "key": "compactness",
+      "zh": "耳机佩戴贴合度检测",
+      "en": "Fit detection"
+    },
+    {
+      "key": "double_device_connect",
+      "zh": "双设备连接",
+      "en": "Dual-device connection"
+    },
+    {
+      "key": "find_headphones",
+      "zh": "找回耳机",
+      "en": "Find My Product"
+    },
+    {
+      "key": "find_earbuds",
+      "zh": "找回耳机",
+      "en": "Find my earbuds"
+    },
+    {
+      "key": "voice_level_setting",
+      "zh": "耳机提示音量",
+      "en": "Prompt volume"
+    },
+    {
+      "key": "tws_prompt",
+      "zh": "耳机提示音开关",
+      "en": "Prompt tone"
+    },
+    {
+      "key": "menu_sound",
+      "zh": "提示音",
+      "en": "Prompt tone"
+    },
+    {
+      "key": "tws_light",
+      "zh": "耳机提示灯光",
+      "en": "Turn off the indicator"
+    },
+    {
+      "key": "ambient_lighting_settings",
+      "zh": "氛围灯设置",
+      "en": "Light effects"
+    },
+    {
+      "key": "light_setting",
+      "zh": "灯光设置",
+      "en": "Flashlight"
+    },
+    {
+      "key": "hearing_protection",
+      "zh": "听力呵护",
+      "en": "Safe volume"
+    },
+    {
+      "key": "frame_no_audio_off",
+      "zh": "无音源输入自动关机",
+      "en": "Auto-off with no audio source"
+    },
+    {
+      "key": "frame_timer_off",
+      "zh": "定时关机",
+      "en": "Shutdown timer"
+    },
+    {
+      "key": "dig_dis_a2dp_title_n",
+      "zh": "断开蓝牙",
+      "en": "Disconnect \n Bluetooth"
+    },
+    {
+      "key": "dig_repair_title",
+      "zh": "重新配对",
+      "en": "Re-pair"
+    },
+    {
+      "key": "clear_pair_record",
+      "zh": "清除配对记录",
+      "en": "Clear pairing record"
+    },
+    {
+      "key": "restore_factory",
+      "zh": "恢复出厂设置",
+      "en": "Factory settings"
+    },
+    {
+      "key": "check_the_authenticity",
+      "zh": "查验真伪",
+      "en": "Verify product"
+    },
+    {
+      "key": "setting_cs_game_mode",
+      "zh": "游戏模式",
+      "en": "Game mode"
+    },
+    {
+      "key": "menu_shake",
+      "zh": "震动设置",
+      "en": "Vibration setting"
+    }
+  ],
+  "speaker_settings_cph": [
+    {
+      "key": "device_name_",
+      "zh": "设备名称",
+      "en": "Device name"
+    },
+    {
+      "key": "menu_dis_ble",
+      "zh": "断开蓝牙",
+      "en": "Disconnect Bluetooth"
+    },
+    {
+      "key": "dig_repair_title",
+      "zh": "重新配对",
+      "en": "Re-pair"
+    },
+    {
+      "key": "double_device_connect",
+      "zh": "双设备连接",
+      "en": "Dual-device connection"
+    },
+    {
+      "key": "bt_connect_log_title",
+      "zh": "蓝牙配对记录",
+      "en": "Bluetooth devices"
+    },
+    {
+      "key": "clear_pair_record",
+      "zh": "清除配对记录",
+      "en": "Clear pairing record"
+    },
+    {
+      "key": "hd_audio_codec",
+      "zh": "高清音频编解码",
+      "en": "HD audio codec"
+    },
+    {
+      "key": "subout_output_level",
+      "zh": "SUB OUT输出电平",
+      "en": "SUB OUT输出电平"
+    },
+    {
+      "key": "frame_timer_off",
+      "zh": "定时关机",
+      "en": "Shutdown timer"
+    },
+    {
+      "key": "saving_mode",
+      "zh": "省电模式",
+      "en": "Power saving mode"
+    },
+    {
+      "key": "frame_no_audio_off",
+      "zh": "无音源输入自动关机",
+      "en": "Auto-off with no audio source"
+    },
+    {
+      "key": "tf_card_setting",
+      "zh": "TF卡设置",
+      "en": "microSD (TF) Card Settings"
+    },
+    {
+      "key": "tws_light",
+      "zh": "耳机提示灯光",
+      "en": "Turn off the indicator"
+    },
+    {
+      "key": "no_input_light_setting",
+      "zh": "无音源输入耳机闪灯提醒",
+      "en": "Flash without audio input"
+    },
+    {
+      "key": "drainage_option",
+      "zh": "排水功能",
+      "en": "Drainage feature"
+    },
+    {
+      "key": "find_headphones",
+      "zh": "找回耳机",
+      "en": "Find My Product"
+    },
+    {
+      "key": "find_earbuds",
+      "zh": "找回耳机",
+      "en": "Find my earbuds"
+    },
+    {
+      "key": "compactness",
+      "zh": "耳机佩戴贴合度检测",
+      "en": "Fit detection"
+    },
+    {
+      "key": "hearing_protection",
+      "zh": "听力呵护",
+      "en": "Safe volume"
+    },
+    {
+      "key": "healthy_tip",
+      "zh": "健康使用提醒",
+      "en": "Break timer"
+    },
+    {
+      "key": "menu_manual",
+      "zh": "用户手册",
+      "en": "User manual"
+    },
+    {
+      "key": "wearing_guidelines",
+      "zh": "佩戴指引",
+      "en": "Wearing instructions"
+    },
+    {
+      "key": "device_version",
+      "zh": "固件版本",
+      "en": "Firmware version"
+    },
+    {
+      "key": "device_mac",
+      "zh": "蓝牙地址",
+      "en": "Mac"
+    },
+    {
+      "key": "check_the_authenticity",
+      "zh": "查验真伪",
+      "en": "Verify product"
+    },
+    {
+      "key": "restore_factory",
+      "zh": "恢复出厂设置",
+      "en": "Factory settings"
+    },
+    {
+      "key": "setting_connect",
+      "zh": "连接设置",
+      "en": "Connection Settings"
+    },
+    {
+      "key": "vol_settings_tips",
+      "zh": "声音设置",
+      "en": "Sound Settings"
+    },
+    {
+      "key": "setting_powerOff",
+      "zh": "关机设置",
+      "en": "Power Off Settings"
+    },
+    {
+      "key": "system_settings",
+      "zh": "系统设置",
+      "en": "System Settings"
+    },
+    {
+      "key": "setting_application",
+      "zh": "应用",
+      "en": "Features"
+    },
+    {
+      "key": "setting_about_speaker",
+      "zh": "关于音箱",
+      "en": "About Device"
+    },
+    {
+      "key": "setting_about_earphone",
+      "zh": "关于耳机",
+      "en": "About Device"
+    }
+  ],
+  "anc_noise_control": [
+    {
+      "key": "setting_cs_medium_noise_cancellation_n",
+      "zh": "舒适降噪",
+      "en": "Medium noise \ncancellation"
+    },
+    {
+      "key": "setting_cs_medium_noise_cancellation",
+      "zh": "舒适降噪",
+      "en": "Medium noise cancellation"
+    },
+    {
+      "key": "setting_cs_ambient_sound_n",
+      "zh": "环境声",
+      "en": "Ambient \nsound"
+    },
+    {
+      "key": "setting_cs_noise_cancellation_off",
+      "zh": "降噪关",
+      "en": "Noise cancellation off"
+    },
+    {
+      "key": "setting_cs_adaptive_short",
+      "zh": "自适应降噪",
+      "en": "Adaptive"
+    },
+    {
+      "key": "setting_cs_adaptive_noise_cancellation",
+      "zh": "自适应降噪",
+      "en": "Adaptive noise cancellation"
+    },
+    {
+      "key": "setting_cs_high_noise_cancellation",
+      "zh": "深度降噪",
+      "en": "High noise cancellation"
+    },
+    {
+      "key": "setting_cs_noise_cancellation_mode",
+      "zh": "降噪模式",
+      "en": "Noise Control"
+    },
+    {
+      "key": "noise_mode_switch",
+      "zh": "降噪模式切换",
+      "en": "Noise Control"
+    },
+    {
+      "key": "ambient_gain_0",
+      "zh": "突出人声",
+      "en": "Vocal Enhancement"
+    },
+    {
+      "key": "ambient_balance",
+      "zh": "平衡",
+      "en": "Classic"
+    },
+    {
+      "key": "ambient_background_boost",
+      "zh": "突出背景声",
+      "en": "Background Boost"
+    },
+    {
+      "key": "ambient_adaptive_transparency",
+      "zh": "透音自适应",
+      "en": "Adaptive Transparency"
+    },
+    {
+      "key": "setting_cs_wind_reduction",
+      "zh": "防风噪",
+      "en": "Wind reduction"
+    },
+    {
+      "key": "setting_cs_ambient_sound",
+      "zh": "环境声",
+      "en": "Ambient sound"
+    },
+    {
+      "key": "setting_cs_noise_cancellation_scene",
+      "zh": "场景降噪",
+      "en": "Scenarios"
+    },
+    {
+      "key": "setting_cs_broad_high",
+      "zh": "深度",
+      "en": "High"
+    },
+    {
+      "key": "anc_cabin",
+      "zh": "机舱",
+      "en": "Airplane"
+    },
+    {
+      "key": "anc_high_speed_rail",
+      "zh": "高铁",
+      "en": "Train"
+    },
+    {
+      "key": "anc_inside",
+      "zh": "室内",
+      "en": "Indoor"
+    },
+    {
+      "key": "anc_outdoors",
+      "zh": "户外",
+      "en": "Outdoor"
+    },
+    {
+      "key": "setting_cs_adaptive_noise_cancellation_n",
+      "zh": "自适应降噪",
+      "en": "Adaptive noise \ncancellation"
+    },
+    {
+      "key": "setting_cs_noise_cancellation_on",
+      "zh": "降噪开",
+      "en": "Noise cancellation on"
+    },
+    {
+      "key": "setting_cs_recite",
+      "zh": "背书",
+      "en": "Recitation"
+    },
+    {
+      "key": "setting_cs_online_courses",
+      "zh": "网课",
+      "en": "Online course"
+    },
+    {
+      "key": "setting_cs_music",
+      "zh": "音乐",
+      "en": "Music"
+    },
+    {
+      "key": "ambient_sound_off",
+      "zh": "环境声关",
+      "en": "环境声关"
+    },
+    {
+      "key": "microphone_sound_control_settings",
+      "zh": "麦克风音效操控设置",
+      "en": "Microphone Sound Effect Settings"
+    },
+    {
+      "key": "setting_cs_adaptive_noise_cancellation_short",
+      "zh": "自适应",
+      "en": "自适应"
+    },
+    {
+      "key": "setting_cs_broad_noise_cancellation",
+      "zh": "宽频降噪",
+      "en": "Broad noise cancellation"
+    },
+    {
+      "key": "setting_cs_low_noise_cancellation_n",
+      "zh": "轻度降噪",
+      "en": "Low noise \ncancellation"
+    },
+    {
+      "key": "setting_cs_low_noise_cancellation_ns",
+      "zh": "轻降噪",
+      "en": "Low noise cancellation"
+    },
+    {
+      "key": "setting_cs_noise_cancellation",
+      "zh": "降噪",
+      "en": "Noise cancellation"
+    },
+    {
+      "key": "setting_cs_noise_cancellation_control",
+      "zh": "降噪控制",
+      "en": "Noise cancellation control"
+    },
+    {
+      "key": "setting_cs_noise_cancellation_en",
+      "zh": "降噪",
+      "en": "Noise reduction"
+    },
+    {
+      "key": "setting_cs_normal_mode",
+      "zh": "标准",
+      "en": "Standard"
+    },
+    {
+      "key": "setting_cs_normal_mode_en",
+      "zh": "标准",
+      "en": "Normal mode"
+    },
+    {
+      "key": "setting_cs_sound_control",
+      "zh": "声音模式",
+      "en": "Sound control"
+    },
+    {
+      "key": "setting_cs_sound_control_jz",
+      "zh": "降噪模式",
+      "en": "Noise Control"
+    },
+    {
+      "key": "setting_cs_transparent",
+      "zh": "通透",
+      "en": "Transparency"
+    },
+    {
+      "key": "setting_cs_transparent_switcher",
+      "zh": "通透开关",
+      "en": "Transparency Mode"
+    },
+    {
+      "key": "wind_noise_cancel",
+      "zh": "抗风噪",
+      "en": "Wind reduction"
+    }
+  ],
+  "eq_presets": [
+    {
+      "key": "setting_cs_classic_1",
+      "zh": "经典",
+      "en": "Classic"
+    },
+    {
+      "key": "clear_vocals",
+      "zh": "清晰人声",
+      "en": "Vocal"
+    },
+    {
+      "key": "setting_cs_customized_1",
+      "zh": "自定义",
+      "en": "Customized"
+    },
+    {
+      "key": "setting_cs_subwoofer",
+      "zh": "低音增强",
+      "en": "Bass boost"
+    },
+    {
+      "key": "setting_cs_treble_boost",
+      "zh": "高音增强",
+      "en": "Treble boost"
+    },
+    {
+      "key": "setting_cs_classic",
+      "zh": "纯正",
+      "en": "Classic"
+    },
+    {
+      "key": "setting_cs_dynamic",
+      "zh": "动感",
+      "en": "Dynamic"
+    },
+    {
+      "key": "setting_cs_music",
+      "zh": "音乐",
+      "en": "Music"
+    },
+    {
+      "key": "setting_cs_game",
+      "zh": "游戏",
+      "en": "Game"
+    },
+    {
+      "key": "setting_cs_movie",
+      "zh": "电影",
+      "en": "Movie"
+    },
+    {
+      "key": "setting_cs_wide_sound_field",
+      "zh": "宽域声场",
+      "en": "Wide Sound Field"
+    },
+    {
+      "key": "setting_cs_vocal",
+      "zh": "人声",
+      "en": "Vocal"
+    },
+    {
+      "key": "ai_magic_sound_title",
+      "zh": "AI妙音",
+      "en": "AI Sound"
+    },
+    {
+      "key": "setting_cs_hifi_original",
+      "zh": "HiFi 原音",
+      "en": "HiFi Original"
+    },
+    {
+      "key": "setting_cs_customized",
+      "zh": "发烧友",
+      "en": "Customized"
+    },
+    {
+      "key": "setting_cs_origin",
+      "zh": "原声",
+      "en": "Original"
+    },
+    {
+      "key": "setting_cs_spatial_audio_2",
+      "zh": "空间音效",
+      "en": "Spatial sound"
+    },
+    {
+      "key": "setting_cs_privacy_protection",
+      "zh": "隐私保护",
+      "en": "Privacy Protection"
+    },
+    {
+      "key": "bassoon",
+      "zh": "重低音",
+      "en": "Heavy bass"
+    },
+    {
+      "key": "setting_cs_monitor",
+      "zh": "监听",
+      "en": "Monitor"
+    },
+    {
+      "key": "setting_cs_ych",
+      "zh": "演唱会",
+      "en": "Concert"
+    },
+    {
+      "key": "setting_cs_jc",
+      "zh": "剧场",
+      "en": "Theatre"
+    },
+    {
+      "key": "setting_cs_hifi_xc",
+      "zh": "HIFI现场",
+      "en": "HIFI live"
+    },
+    {
+      "key": "dolby_setting_imax",
+      "zh": "巨幕影院",
+      "en": "Theatre"
+    },
+    {
+      "key": "setting_cs_soft",
+      "zh": "柔和",
+      "en": "Soft"
+    },
+    {
+      "key": "setting_cs_diy",
+      "zh": "DIY",
+      "en": "DIY"
+    },
+    {
+      "key": "setting_eq_party",
+      "zh": "派对",
+      "en": "Party"
+    },
+    {
+      "key": "setting_cs_karaoke",
+      "zh": "K歌",
+      "en": "Karaoke"
+    },
+    {
+      "key": "setting_cs_theatre",
+      "zh": "影院",
+      "en": "Movie"
+    }
+  ],
+  "scene_modes": [
+    {
+      "key": "setting_cs_recite",
+      "zh": "背书",
+      "en": "Recitation"
+    },
+    {
+      "key": "setting_cs_online_courses",
+      "zh": "网课",
+      "en": "Online course"
+    },
+    {
+      "key": "setting_cs_music",
+      "zh": "音乐",
+      "en": "Music"
+    },
+    {
+      "key": "setting_cs_game",
+      "zh": "游戏",
+      "en": "Game"
+    },
+    {
+      "key": "setting_cs_sound_mode",
+      "zh": "场景模式",
+      "en": "Sound Modes"
+    },
+    {
+      "key": "setting_cs_game_off",
+      "zh": "游戏关",
+      "en": "Game mode off"
+    },
+    {
+      "key": "setting_cs_fps_pro",
+      "zh": "FPS Pro",
+      "en": "FPS Pro"
+    },
+    {
+      "key": "setting_cs_exclusive_tuning",
+      "zh": "专属调音",
+      "en": "Personalized Tuning"
+    },
+    {
+      "key": "sports",
+      "zh": "运动",
+      "en": "Sports"
+    },
+    {
+      "key": "setting_cs_book",
+      "zh": "听书",
+      "en": "Vocal"
+    },
+    {
+      "key": "setting_cs_theatre_game_mode",
+      "zh": "影院",
+      "en": "Theatre"
+    },
+    {
+      "key": "optimized_for_dolby_atmos",
+      "zh": "Dolby Audio",
+      "en": "Dolby Audio"
+    },
+    {
+      "key": "setting_cs_spatial_audio",
+      "zh": "空间音频",
+      "en": "Spatial audio"
+    },
+    {
+      "key": "setting_space_mode_lock",
+      "zh": "头部追踪关闭",
+      "en": "Head-tracking off"
+    },
+    {
+      "key": "setting_space_mode_follow",
+      "zh": "头部追踪打开",
+      "en": "Head-tracking on"
+    },
+    {
+      "key": "setting_cs_dubi",
+      "zh": "杜比音效",
+      "en": "Dolby Audio"
+    },
+    {
+      "key": "setting_cs_balance",
+      "zh": "均衡",
+      "en": "均衡"
+    },
+    {
+      "key": "setting_cs_fps",
+      "zh": "FPS",
+      "en": "FPS"
+    },
+    {
+      "key": "setting_cs_movie",
+      "zh": "电影",
+      "en": "Movie"
+    },
+    {
+      "key": "setting_cs_spatial_audio_2",
+      "zh": "空间音效",
+      "en": "Spatial sound"
+    },
+    {
+      "key": "setting_cs_classic_1",
+      "zh": "经典",
+      "en": "Classic"
+    },
+    {
+      "key": "sub_base",
+      "zh": "低音增强",
+      "en": "Bass boost"
+    },
+    {
+      "key": "earphone_return",
+      "zh": "耳返音效",
+      "en": "Sidetone Effect"
+    },
+    {
+      "key": "sound_avoidance_switch_title",
+      "zh": "耳返/避音开关",
+      "en": "Sidetone/Voice Isolation"
+    },
+    {
+      "key": "music",
+      "zh": "音乐",
+      "en": "Music"
+    }
+  ],
+  "dolby_audio": [
+    {
+      "key": "dolby_setting_concert",
+      "zh": "演唱会",
+      "en": "Concert"
+    },
+    {
+      "key": "dolby_setting_music_hall",
+      "zh": "音乐厅",
+      "en": "Concert Hall"
+    },
+    {
+      "key": "dolby_setting_live_house",
+      "zh": "Live House",
+      "en": "Live House"
+    },
+    {
+      "key": "dolby_setting_imax",
+      "zh": "巨幕影院",
+      "en": "Theatre"
+    }
+  ],
+  "controls_tap_key": [
+    {
+      "key": "setting_cs_adaptive_short",
+      "zh": "自适应降噪",
+      "en": "Adaptive"
+    },
+    {
+      "key": "setting_cs_adaptive_noise_cancellation",
+      "zh": "自适应降噪",
+      "en": "Adaptive noise cancellation"
+    },
+    {
+      "key": "setting_cs_high_noise_cancellation",
+      "zh": "深度降噪",
+      "en": "High noise cancellation"
+    },
+    {
+      "key": "setting_cs_pause_or_play",
+      "zh": "播放/暂停",
+      "en": "Play/Pause"
+    },
+    {
+      "key": "setting_cs_previous_track",
+      "zh": "上一曲",
+      "en": "Previous track"
+    },
+    {
+      "key": "setting_cs_next_track",
+      "zh": "下一曲",
+      "en": "Next track"
+    },
+    {
+      "key": "setting_cs_game_mode",
+      "zh": "游戏模式",
+      "en": "Game mode"
+    },
+    {
+      "key": "setting_cs_voice_assistant_1",
+      "zh": "唤醒手机语音助手",
+      "en": "Voice assistant"
+    },
+    {
+      "key": "setting_cs_take_photo",
+      "zh": "拍照",
+      "en": "Take a photo"
+    },
+    {
+      "key": "setting_cs_neither",
+      "zh": "都不选择",
+      "en": "Neither"
+    },
+    {
+      "key": "setting_cs_reject_a_call",
+      "zh": "拒接来电",
+      "en": "Reject a call"
+    },
+    {
+      "key": "setting_cs_mute_un_mute_a_call",
+      "zh": "通话静音/非静音",
+      "en": "Mute/UnMute a call"
+    },
+    {
+      "key": "setting_cs_sound_control",
+      "zh": "声音模式",
+      "en": "Sound control"
+    },
+    {
+      "key": "setting_cs_noise_cancellation",
+      "zh": "降噪",
+      "en": "Noise cancellation"
+    },
+    {
+      "key": "setting_cs_ambient_sound",
+      "zh": "环境声",
+      "en": "Ambient sound"
+    },
+    {
+      "key": "setting_cs_noise_cancellation_off",
+      "zh": "降噪关",
+      "en": "Noise cancellation off"
+    },
+    {
+      "key": "setting_cs_volume_up",
+      "zh": "音量加",
+      "en": "Volume up"
+    },
+    {
+      "key": "setting_cs_volume_down",
+      "zh": "音量减",
+      "en": "Volume down"
+    },
+    {
+      "key": "setting_cs_sound_control_jz",
+      "zh": "降噪模式",
+      "en": "Noise Control"
+    },
+    {
+      "key": "setting_cs_noise_cancellation_mode",
+      "zh": "降噪模式",
+      "en": "Noise Control"
+    },
+    {
+      "key": "setting_cs_sound_mode",
+      "zh": "场景模式",
+      "en": "Sound Modes"
+    },
+    {
+      "key": "no_function",
+      "zh": "无功能",
+      "en": "None"
+    },
+    {
+      "key": "sound_effect_mode",
+      "zh": "音效模式",
+      "en": "Sound Modes"
+    },
+    {
+      "key": "setting_cs_earmuff_switch",
+      "zh": "耳套切换",
+      "en": "Earmuff switch"
+    },
+    {
+      "key": "scene_mode",
+      "zh": "场景模式",
+      "en": "Sound Modes"
+    },
+    {
+      "key": "setting_cs_voice_ai_assistant_1",
+      "zh": "唤醒AI助手",
+      "en": "Activate AI Assistant"
+    },
+    {
+      "key": "setting_cs_volume_up_case",
+      "zh": "音量加",
+      "en": "Volume up"
+    },
+    {
+      "key": "setting_cs_volume_up_symbol",
+      "zh": "音量加",
+      "en": "Volume up"
+    },
+    {
+      "key": "setting_cs_volume_down_case",
+      "zh": "音量减",
+      "en": "Volume down"
+    },
+    {
+      "key": "setting_cs_volume_down_symbol",
+      "zh": "音量减",
+      "en": "Volume down"
+    },
+    {
+      "key": "change_eq",
+      "zh": "EQ切换",
+      "en": "Switch EQ"
+    },
+    {
+      "key": "setting_cs_slide_volume_off",
+      "zh": "滑动耳机调节音量关",
+      "en": "Slide volume control off"
+    },
+    {
+      "key": "setting_cs_slide_volume_on",
+      "zh": "滑动耳机调节音量开",
+      "en": "Slide volume control on"
+    },
+    {
+      "key": "control_setting_ai_assistant",
+      "zh": "APP关闭唤醒手机语音助手\nAPP打开唤醒漫问漫答",
+      "en": "APP关闭唤醒手机语音助手\nAPP打开唤醒漫问漫答"
+    },
+    {
+      "key": "setting_cs_voice_phone_assistant",
+      "zh": "唤醒手机语音助手",
+      "en": "Voice Assistant"
+    },
+    {
+      "key": "voice_man_wen_man_da",
+      "zh": "唤醒漫问漫答",
+      "en": "Activate EDIFIER Assistant"
+    },
+    {
+      "key": "voice_man_wen_man_da_foreground",
+      "zh": "唤醒漫问漫答（仅APP在前台可用）",
+      "en": "唤醒漫问漫答（仅APP在前台可用）"
+    },
+    {
+      "key": "setting_cs_music_game_dolby_audio",
+      "zh": "音乐/游戏/杜比音效",
+      "en": "Music/Game/Dolby Audio"
+    },
+    {
+      "key": "setting_cs_scene_switch",
+      "zh": "场景切换",
+      "en": "Music/game mode switch"
+    },
+    {
+      "key": "setting_cs_voice_ai_assistant_lingxi",
+      "zh": "灵犀AI助手",
+      "en": "灵犀AI助手"
+    },
+    {
+      "key": "setting_cs_noise_cancellation_control",
+      "zh": "降噪控制",
+      "en": "Noise cancellation control"
+    },
+    {
+      "key": "setting_cs_medium_noise_cancellation",
+      "zh": "舒适降噪",
+      "en": "Medium noise cancellation"
+    },
+    {
+      "key": "setting_cs_voice_enhancement",
+      "zh": "人声增强",
+      "en": "Voice enhancement"
+    },
+    {
+      "key": "setting_cs_wind_reduction",
+      "zh": "防风噪",
+      "en": "Wind reduction"
+    },
+    {
+      "key": "setting_cs_normal_mode",
+      "zh": "标准",
+      "en": "Standard"
+    },
+    {
+      "key": "setting_cs_sound_effects_and_game",
+      "zh": "声效与游戏",
+      "en": "Sound effects and game"
+    },
+    {
+      "key": "setting_cs_classic",
+      "zh": "纯正",
+      "en": "Classic"
+    },
+    {
+      "key": "setting_cs_dynamic",
+      "zh": "动感",
+      "en": "Dynamic"
+    },
+    {
+      "key": "setting_cs_surround_en",
+      "zh": "全景声",
+      "en": "Surround"
+    },
+    {
+      "key": "setting_cs_customized",
+      "zh": "发烧友",
+      "en": "Customized"
+    },
+    {
+      "key": "setting_cs_game",
+      "zh": "游戏",
+      "en": "Game"
+    },
+    {
+      "key": "long_press_settings",
+      "zh": "长按",
+      "en": "Press and hold"
+    },
+    {
+      "key": "short_press_setting",
+      "zh": "单击功能设置",
+      "en": "Single tap to..."
+    },
+    {
+      "key": "pinch_1",
+      "zh": "按压1下",
+      "en": "Single pinch"
+    },
+    {
+      "key": "light_tap_1",
+      "zh": "轻触1下",
+      "en": "Single tap"
+    },
+    {
+      "key": "single_click",
+      "zh": "单击",
+      "en": "Tap"
+    },
+    {
+      "key": "setting_cs_slide",
+      "zh": "滑动",
+      "en": "Slide"
+    },
+    {
+      "key": "long_tap_settings",
+      "zh": "长按",
+      "en": "Tap and hold"
+    },
+    {
+      "key": "long_pinch_settings",
+      "zh": "长按",
+      "en": "Pinch and hold"
+    },
+    {
+      "key": "tripleclick_setting",
+      "zh": "三击功能设置",
+      "en": "Triple tap to..."
+    },
+    {
+      "key": "pinch_3",
+      "zh": "按压3下",
+      "en": "Triple pinch"
+    },
+    {
+      "key": "light_tap_3",
+      "zh": "轻触3下",
+      "en": "Triple tap"
+    },
+    {
+      "key": "third_click",
+      "zh": "短按3下",
+      "en": "Triple press"
+    },
+    {
+      "key": "dbclick_setting",
+      "zh": "双击功能设置",
+      "en": "Double tap to..."
+    },
+    {
+      "key": "pinch_2",
+      "zh": "按压2下",
+      "en": "Double pinch"
+    },
+    {
+      "key": "light_tap_2",
+      "zh": "轻触2下",
+      "en": "Double tap"
+    },
+    {
+      "key": "double_click",
+      "zh": "短按2下",
+      "en": "Double press"
+    },
+    {
+      "key": "tripleclick",
+      "zh": "三击",
+      "en": "Triple Press"
+    },
+    {
+      "key": "dbclick",
+      "zh": "双击",
+      "en": "Double Tap"
+    },
+    {
+      "key": "control_settings",
+      "zh": "操控设置",
+      "en": "Control settings"
+    },
+    {
+      "key": "left_ear",
+      "zh": "左耳",
+      "en": "Left"
+    },
+    {
+      "key": "right_ear",
+      "zh": "右耳",
+      "en": "Right"
+    },
+    {
+      "key": "setting_cs_double_mode_switch",
+      "zh": "蓝牙2.4G双模式切换",
+      "en": "Bluetooth/2.4GHz Bluetooth mode switch"
+    },
+    {
+      "key": "setting_cs_bluetooth_key",
+      "zh": "蓝牙键",
+      "en": "Bluetooth key"
+    },
+    {
+      "key": "setting_cs_no_ear_distinction",
+      "zh": "不区分左右耳",
+      "en": "No left/right ear distinction"
+    },
+    {
+      "key": "setting_cs_voice_assistant",
+      "zh": "语音助手",
+      "en": "Voice assistant"
+    },
+    {
+      "key": "setting_cs_transparent_switcher",
+      "zh": "通透开关",
+      "en": "Transparency Mode"
+    },
+    {
+      "key": "setting_cs_light_switch",
+      "zh": "灯效切换",
+      "en": "Switch Light Effects"
+    },
+    {
+      "key": "setting_cs_power_play_tip",
+      "zh": "电量播报",
+      "en": "Announce battery level"
+    },
+    {
+      "key": "tap_sensitivity",
+      "zh": "敲击灵敏度",
+      "en": "Tap sensitivity"
+    }
+  ],
+  "hd_codec_styles": {
+    "HDCodecData$LdacStyle01": [
+      {
+        "key": "setting_disable_ldac",
+        "zh": "关闭LDAC",
+        "en": "Disable LDAC"
+      },
+      {
+        "key": "setting_44_or_48",
+        "zh": "44.1/48kHz采样率",
+        "en": "Sampling rate of 44.1/48kHz"
+      },
+      {
+        "key": "setting_96k",
+        "zh": "96kHz采样率",
+        "en": "Sampling rate of 96kHz"
+      }
+    ],
+    "HDCodecData$LhdcStyle01": [
+      {
+        "key": "setting_disable_lhdc",
+        "zh": "关闭LHDC",
+        "en": "Disable LHDC"
+      },
+      {
+        "key": "setting_48k",
+        "zh": "48kHz采样率",
+        "en": "Sampling rate of 48kHz"
+      },
+      {
+        "key": "setting_96k",
+        "zh": "96kHz采样率",
+        "en": "Sampling rate of 96kHz"
+      },
+      {
+        "key": "setting_192k",
+        "zh": "192kHz采样率",
+        "en": "Sampling rate of 192kHz"
+      }
+    ],
+    "HDCodecData$LhdcStyle02": [
+      {
+        "key": "setting_disable_lhdc",
+        "zh": "关闭LHDC",
+        "en": "Disable LHDC"
+      },
+      {
+        "key": "setting_400k",
+        "zh": "400Kbps码流",
+        "en": "400Kbps stream"
+      },
+      {
+        "key": "setting_500k",
+        "zh": "500Kbps码流",
+        "en": "500Kbps stream"
+      },
+      {
+        "key": "setting_900k",
+        "zh": "900Kbps码流",
+        "en": "900Kbps stream"
+      }
+    ],
+    "HDCodecData$LhdcStyle03": [
+      {
+        "key": "setting_disable_lhdc",
+        "zh": "关闭LHDC",
+        "en": "Disable LHDC"
+      },
+      {
+        "key": "setting_44_or_48",
+        "zh": "44.1/48kHz采样率",
+        "en": "Sampling rate of 44.1/48kHz"
+      },
+      {
+        "key": "setting_96k",
+        "zh": "96kHz采样率",
+        "en": "Sampling rate of 96kHz"
+      }
+    ],
+    "HDCodecData$LhdcStyle04": [
+      {
+        "key": "setting_disable_lhdc",
+        "zh": "关闭LHDC",
+        "en": "Disable LHDC"
+      },
+      {
+        "key": "setting_44_or_48",
+        "zh": "44.1/48kHz采样率",
+        "en": "Sampling rate of 44.1/48kHz"
+      },
+      {
+        "key": "setting_96k",
+        "zh": "96kHz采样率",
+        "en": "Sampling rate of 96kHz"
+      },
+      {
+        "key": "setting_192k",
+        "zh": "192kHz采样率",
+        "en": "Sampling rate of 192kHz"
+      }
+    ]
+  },
+  "hd_codec_descriptions": [
+    {
+      "cls": "HDDescription$ProductReconnect",
+      "key": "save_setting_new",
+      "zh": "您的选项未保存，保存生效后产品将重连APP，请确认是否保存",
+      "en": "Settings are not saved. Once saved, the headphones will reconnect to the app. Please confirm."
+    },
+    {
+      "cls": "HDDescription$ProductReconnect",
+      "key": "hd_operate_tip",
+      "zh": "产品即将重连APP",
+      "en": "The product will reconnect to the app."
+    },
+    {
+      "cls": "HDDescription$ProductRepair",
+      "key": "save_setting",
+      "zh": "您的选项未保存，保存生效后耳机将会进入蓝牙配对状态，请确认是否保存",
+      "en": "Your settings have not been saved. Once saved, the headphones will enter Bluetooth pairing mode. Please confirm."
+    },
+    {
+      "cls": "HDDescription$ProductRepair",
+      "key": "hd_operate_tip_01",
+      "zh": "产品将会进入蓝牙配对状态",
+      "en": "The product will enter Bluetooth pairing mode."
+    },
+    {
+      "cls": "HDDescription$ProductRepairAndCloseMultiConnection",
+      "key": "save_setting_5",
+      "zh": "您的选项未保存，保存生效后产品将会进入蓝牙配对状态，并暂时关闭双设备连接功能，请确认是否保存",
+      "en": "Settings are not saved. Once saved, the headphones will enter Bluetooth pairing mode and the dual-device connection will be temporarily disabled. Please confirm."
+    },
+    {
+      "cls": "HDDescription$ProductRepairAndCloseMultiConnection",
+      "key": "hd_operate_tip_5",
+      "zh": "产品将会进入蓝牙配对状态，并暂时关闭双设备连接功能",
+      "en": "The product will enter Bluetooth pairing mode and the dual-device connection will be temporarily disabled."
+    }
+  ],
+  "beep_controls": [
+    {
+      "cls": "Beep$BluetoothSwitcher",
+      "key": "beep_bt",
+      "zh": "蓝牙提示音",
+      "en": "Bluetooth connection"
+    },
+    {
+      "cls": "Beep$ClickToneSwitcher",
+      "key": "click_tone_switch",
+      "zh": "敲击提示音开关",
+      "en": "Tapping Prompt"
+    },
+    {
+      "cls": "Beep$EarphoneVolumeProgress",
+      "key": "voice_level_setting",
+      "zh": "耳机提示音量",
+      "en": "Prompt volume"
+    },
+    {
+      "cls": "Beep$KidsPowerSoundSelector",
+      "key": "beep_kids_power_sound_select",
+      "zh": "开关机提示音选择",
+      "en": "开关机提示音选择"
+    },
+    {
+      "cls": "Beep$LightSwitcher",
+      "key": "beep_sound_and_light",
+      "zh": "有声灯效提示音",
+      "en": "有声灯效提示音"
+    },
+    {
+      "cls": "Beep$LowBatterySwitcher",
+      "key": "beep_low_bat",
+      "zh": "低电量提示音",
+      "en": "Low battery"
+    },
+    {
+      "cls": "Beep$MaxVolumeSwitcher",
+      "key": "beep_bt_max",
+      "zh": "最大音量提示音",
+      "en": "Maximum prompt volume"
+    },
+    {
+      "cls": "Beep$NewSkinTouchSwitcher",
+      "key": "touch_new_skin_prompt",
+      "zh": "触控提示音开关",
+      "en": "Tapping Prompt"
+    },
+    {
+      "cls": "Beep$PowerOnSwitcher",
+      "key": "beep_start_up",
+      "zh": "开机提示音",
+      "en": "开机提示音"
+    },
+    {
+      "cls": "Beep$PressPromptSwitcher",
+      "key": "press_prompt",
+      "zh": "按压提示音开关",
+      "en": "Pressing Prompt"
+    },
+    {
+      "cls": "Beep$SoundLightSwitcher",
+      "key": "beep_sound_and_light",
+      "zh": "有声灯效提示音",
+      "en": "有声灯效提示音"
+    },
+    {
+      "cls": "Beep$TapSwitcher",
+      "key": "tapping_prompt",
+      "zh": "敲击提示音",
+      "en": "Tapping prompt"
+    },
+    {
+      "cls": "Beep$ToneSwitcher",
+      "key": "click_tone_switch",
+      "zh": "敲击提示音开关",
+      "en": "Tapping Prompt"
+    },
+    {
+      "cls": "Beep$TouchSwitcher",
+      "key": "new_skin_prompt",
+      "zh": "提示音开关",
+      "en": "提示音开关"
+    },
+    {
+      "cls": "Beep$TwsSwitcher",
+      "key": "beep_bt_tws",
+      "zh": "TWS提示音",
+      "en": "TWS prompt"
+    },
+    {
+      "cls": "Beep$VolumeProgress",
+      "key": "prompt_voice_volume",
+      "zh": "提示音音量",
+      "en": "Prompt Volume"
+    }
+  ],
+  "beep_extra": [
+    {
+      "key": "menu_sound",
+      "zh": "提示音",
+      "en": "Prompt tone"
+    },
+    {
+      "key": "beep_common_series",
+      "zh": "普通提示音",
+      "en": "Default"
+    },
+    {
+      "key": "beep_miao_series",
+      "zh": "\"喵\"系列提示音",
+      "en": "Cat's meow"
+    },
+    {
+      "key": "voice_level_setting",
+      "zh": "耳机提示音量",
+      "en": "Prompt volume"
+    }
+  ],
+  "timed_shutdown": [
+    {
+      "key": "frame_timer_off",
+      "zh": "定时关机",
+      "en": "Shutdown timer"
+    },
+    {
+      "key": "timer_off",
+      "zh": "不开启",
+      "en": "Never"
+    },
+    {
+      "key": "timer_10",
+      "zh": "10分钟后",
+      "en": "In 10 minutes"
+    },
+    {
+      "key": "timer_20",
+      "zh": "20分钟后",
+      "en": "In 20 minutes"
+    },
+    {
+      "key": "timer_30",
+      "zh": "30分钟后",
+      "en": "In 30 minutes"
+    },
+    {
+      "key": "timer_1h",
+      "zh": "1小时后",
+      "en": "In 1 hour"
+    },
+    {
+      "key": "timer_2h",
+      "zh": "2小时后",
+      "en": "In 2 hours"
+    },
+    {
+      "key": "timer_3h",
+      "zh": "3小时后",
+      "en": "In 3 hours"
+    },
+    {
+      "key": "timer_5",
+      "zh": "5分钟后",
+      "en": "In 5 minutes"
+    },
+    {
+      "key": "timer_15",
+      "zh": "15分钟后",
+      "en": "In 15 minutes"
+    },
+    {
+      "key": "timer_90",
+      "zh": "1.5小时后",
+      "en": "In 1.5 hours"
+    }
+  ],
+  "wear_detection": [
+    {
+      "key": "menu_inear",
+      "zh": "佩戴检测",
+      "en": "Wearing \n detection"
+    },
+    {
+      "key": "ear_detection_close",
+      "zh": "关闭音乐自动播放/暂停功能",
+      "en": "Disable wearing detection"
+    },
+    {
+      "key": "ear_detection_pause_and_play",
+      "zh": "摘下暂停音乐、戴上播放音乐",
+      "en": "Pause audio when earbuds are removed, play audio when inserted"
+    },
+    {
+      "key": "ear_detection_pause_and_no_action",
+      "zh": "摘下暂停音乐、戴上无动作",
+      "en": "Pause audio when earbuds are removed, no action when inserted"
+    }
+  ],
+  "shake_options": [
+    {
+      "key": "menu_shake",
+      "zh": "震动设置",
+      "en": "Vibration setting"
+    },
+    {
+      "key": "on_shake",
+      "zh": "开机时震动",
+      "en": "Vibrate when turned on"
+    },
+    {
+      "key": "off_shake",
+      "zh": "关机时震动",
+      "en": "Vibrate when turned off"
+    },
+    {
+      "key": "call_shake",
+      "zh": "来电时震动",
+      "en": "Vibrate when there are incoming calls"
+    }
+  ],
+  "ambient_light": [
+    {
+      "key": "pure_color_static_light",
+      "zh": "纯色静光",
+      "en": "Static"
+    },
+    {
+      "key": "light_ambient_fwhx",
+      "zh": "氛围呼吸",
+      "en": "Breathing"
+    },
+    {
+      "key": "iridescence_tide",
+      "zh": "幻彩潮汐",
+      "en": "Rainbow"
+    },
+    {
+      "key": "light_color",
+      "zh": "光冷版",
+      "en": "Light"
+    },
+    {
+      "key": "deep_color",
+      "zh": "能量版",
+      "en": "Dark"
+    },
+    {
+      "key": "light_ambient_sgld",
+      "zh": "声光律动",
+      "en": "Sound and light"
+    },
+    {
+      "key": "energy_stacking",
+      "zh": "能量堆叠",
+      "en": "Stacked"
+    },
+    {
+      "key": "light_ambient_xcly",
+      "zh": "炫彩涟漪",
+      "en": "Glittering and colorful"
+    },
+    {
+      "key": "dazzling_resplendent",
+      "zh": "流光溢彩",
+      "en": "Glittering colors"
+    },
+    {
+      "key": "ambient_light_quantum_entanglement",
+      "zh": "量子纠缠",
+      "en": "量子纠缠"
+    },
+    {
+      "key": "double_star_convergence",
+      "zh": "双星汇聚",
+      "en": "Converged"
+    },
+    {
+      "key": "ambient_light",
+      "zh": "氛围灯",
+      "en": "Ambient light"
+    },
+    {
+      "key": "rainbow",
+      "zh": "彩虹",
+      "en": "Rainbow"
+    },
+    {
+      "key": "ambient_light_flowing_light",
+      "zh": "流光",
+      "en": "Flowing Light"
+    },
+    {
+      "key": "ambient_light_starry_sky",
+      "zh": "云涌",
+      "en": "Rolling Clouds"
+    },
+    {
+      "key": "ambient_light_lava",
+      "zh": "熔岩",
+      "en": "Lava"
+    },
+    {
+      "key": "ambient_light_starry_sky_real",
+      "zh": "星空",
+      "en": "Starry Sky"
+    },
+    {
+      "key": "ambient_light_radio_wave",
+      "zh": "电波",
+      "en": "Radio Waves"
+    },
+    {
+      "key": "ambient_light_light_trace",
+      "zh": "光痕",
+      "en": "Light Trails"
+    },
+    {
+      "key": "ambient_light_stellar_ring",
+      "zh": "星环",
+      "en": "Star Ring"
+    },
+    {
+      "key": "ambient_light_sea_rhyme",
+      "zh": "海韵",
+      "en": "Ocean Waves"
+    },
+    {
+      "key": "ambient_light_light_wheel",
+      "zh": "光轮",
+      "en": "Halo"
+    },
+    {
+      "key": "steady_on",
+      "zh": "常亮",
+      "en": "On"
+    },
+    {
+      "key": "breathing",
+      "zh": "呼吸",
+      "en": "Breathing"
+    },
+    {
+      "key": "ambient_light_switch",
+      "zh": "氛围灯开关",
+      "en": "Lighting"
+    },
+    {
+      "key": "gradient",
+      "zh": "渐变",
+      "en": "Gradient"
+    },
+    {
+      "key": "timer_off",
+      "zh": "不开启",
+      "en": "Never"
+    },
+    {
+      "key": "time_minute_unit",
+      "zh": "%d分钟",
+      "en": "%d min"
+    },
+    {
+      "key": "time_5s",
+      "zh": "5秒",
+      "en": "5s"
+    },
+    {
+      "key": "time_10s",
+      "zh": "10秒",
+      "en": "10s"
+    },
+    {
+      "key": "time_20s",
+      "zh": "20秒",
+      "en": "20s"
+    },
+    {
+      "key": "lighting",
+      "zh": "长亮",
+      "en": "On"
+    },
+    {
+      "key": "distance_far",
+      "zh": "远距离",
+      "en": "High"
+    },
+    {
+      "key": "distance_normal",
+      "zh": "普通",
+      "en": "General"
+    },
+    {
+      "key": "distance_nearly",
+      "zh": "近距离",
+      "en": "Low"
+    },
+    {
+      "key": "close",
+      "zh": "关闭",
+      "en": "OFF"
+    },
+    {
+      "key": "open",
+      "zh": "开启",
+      "en": "On"
+    },
+    {
+      "key": "smart_light_separation_wakeup",
+      "zh": "控制面板灯光隔空唤醒",
+      "en": "Lit by hand approach"
+    },
+    {
+      "key": "smart_light_lighting",
+      "zh": "控制面板灯光常亮",
+      "en": "On"
+    }
+  ],
+  "microphone_and_recording": [
+    {
+      "key": "effect_ori",
+      "zh": "原音",
+      "en": "Original"
+    },
+    {
+      "key": "reverb",
+      "zh": "混响",
+      "en": "Reverb"
+    },
+    {
+      "key": "mic_sound_jx_sound",
+      "zh": "巨星音效",
+      "en": "Superstar"
+    },
+    {
+      "key": "mic_sound_ktv_sound",
+      "zh": "KTV音效",
+      "en": "KTV"
+    },
+    {
+      "key": "mic_sound_zcyx",
+      "zh": "主持音效",
+      "en": "主持音效"
+    },
+    {
+      "key": "male_2_female",
+      "zh": "男变女",
+      "en": "男变女"
+    },
+    {
+      "key": "female_2_male",
+      "zh": "女变男",
+      "en": "女变男"
+    },
+    {
+      "key": "baby_effect",
+      "zh": "娃娃音效",
+      "en": "娃娃音效"
+    },
+    {
+      "key": "monster_effect",
+      "zh": "魔兽音效",
+      "en": "魔兽音效"
+    },
+    {
+      "key": "mic_sound_ys_sound",
+      "zh": "原声音效",
+      "en": "Original"
+    },
+    {
+      "key": "mic_sound_zy_sound",
+      "zh": "专业音效",
+      "en": "Singer"
+    },
+    {
+      "key": "mic_sound_yj_sound",
+      "zh": "演讲音效",
+      "en": "Speech"
+    },
+    {
+      "key": "mic_sound_jc_sound",
+      "zh": "剧场音效",
+      "en": "Theater"
+    },
+    {
+      "key": "mic_sound_sc_sound",
+      "zh": "说唱音效",
+      "en": "Rap"
+    },
+    {
+      "key": "mic_sound_my_sound",
+      "zh": "民谣音效",
+      "en": "Folk"
+    }
+  ],
+  "misc_tf_time_channel_pixel": [
+    {
+      "key": "pixel_type_clocks",
+      "zh": "时钟类",
+      "en": "Clocks"
+    },
+    {
+      "key": "pixel_type_gaming",
+      "zh": "游戏类",
+      "en": "Gaming"
+    },
+    {
+      "key": "pixel_type_work",
+      "zh": "打工类",
+      "en": "Work"
+    },
+    {
+      "key": "pixel_type_study",
+      "zh": "读书类",
+      "en": "Study"
+    },
+    {
+      "key": "pixel_type_cats",
+      "zh": "猫咪类",
+      "en": "Cats"
+    },
+    {
+      "key": "pixel_type_dogs",
+      "zh": "狗狗类",
+      "en": "Dogs"
+    },
+    {
+      "key": "pixel_type_buzzwords",
+      "zh": "热梗类",
+      "en": "Buzzwords"
+    },
+    {
+      "key": "pixel_type_cyberpunk",
+      "zh": "赛博类",
+      "en": "Cyberpunk"
+    },
+    {
+      "key": "pixel_type_spectrums",
+      "zh": "频谱类",
+      "en": "Spectrums"
+    },
+    {
+      "key": "pixel_bar_custom_scene",
+      "zh": "个性场景",
+      "en": "Scenarios"
+    },
+    {
+      "key": "time_tools",
+      "zh": "时间工具",
+      "en": "Time Tools"
+    },
+    {
+      "key": "pixel_bar_diy_space",
+      "zh": "自创空间",
+      "en": "Custom Content"
+    },
+    {
+      "key": "pixel_bar_music_visualization",
+      "zh": "音乐可视化",
+      "en": "Music Visualization"
+    },
+    {
+      "key": "channel_setting_config_6",
+      "zh": "主箱播放右声道，副箱播放左声道",
+      "en": "Active Speaker: Right channel"
+    },
+    {
+      "key": "channel_setting_config_7",
+      "zh": "主箱播放左声道，副箱播放右声道",
+      "en": "Active Speaker: Left channel"
+    },
+    {
+      "key": "channel_setting_config_4",
+      "zh": "TWS立体声模式",
+      "en": "TWS立体声模式"
+    },
+    {
+      "key": "channel_setting_config_5",
+      "zh": "TWS串联模式",
+      "en": "TWS串联模式"
+    },
+    {
+      "key": "channel_setting_config_1",
+      "zh": "混音模式（不区分左右声道）",
+      "en": "Mixed channels"
+    },
+    {
+      "key": "channel_setting_config_2",
+      "zh": "前左声道+后右声道",
+      "en": "Front tweeter for left channel and rear for right"
+    },
+    {
+      "key": "channel_setting_config_3",
+      "zh": "前右声道+后左声道",
+      "en": "Front tweeter for right channel and rear for left"
+    },
+    {
+      "key": "setting_tf_play_mode_order",
+      "zh": "顺序播放",
+      "en": "Sequential"
+    },
+    {
+      "key": "setting_tf_play_mode_random",
+      "zh": "随机播放",
+      "en": "Shuffle"
+    },
+    {
+      "key": "time_calibration",
+      "zh": "时间校准",
+      "en": "Clock synchronization"
+    },
+    {
+      "key": "hour_12",
+      "zh": "12小时制",
+      "en": "12-hour time"
+    },
+    {
+      "key": "hour_24",
+      "zh": "24小时制",
+      "en": "24-hour time"
+    }
+  ],
+  "box_exceptions": [
+    {
+      "cls": "BoxException$ExceptBoxOffline",
+      "key": "box_offline_tips",
+      "zh": "充电仓已离线！",
+      "en": "Charging case offline"
+    },
+    {
+      "cls": "BoxException$ExceptMeetDownloadProgress",
+      "key": "box_except_common",
+      "zh": "充电仓功能占用中，请稍后再试",
+      "en": "Charging case is busy. Please try again later."
+    },
+    {
+      "cls": "BoxException$ExceptMwmdProgress",
+      "key": "box_except_common",
+      "zh": "充电仓功能占用中，请稍后再试",
+      "en": "Charging case is busy. Please try again later."
+    },
+    {
+      "cls": "BoxException$ExceptRecording",
+      "key": "box_except_common",
+      "zh": "充电仓功能占用中，请稍后再试",
+      "en": "Charging case is busy. Please try again later."
+    },
+    {
+      "cls": "BoxException$ExceptUpgradeProgress",
+      "key": "box_except_common",
+      "zh": "充电仓功能占用中，请稍后再试",
+      "en": "Charging case is busy. Please try again later."
+    },
+    {
+      "cls": "BoxException$ExceptWakeupScreen",
+      "key": "box_except_wakeup_screen",
+      "zh": "充电仓已锁屏，请亮屏解锁后再试",
+      "en": "Charging case locked. Unlock the screen and retry."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+name: Sync Edifier Catalog
+
+on:
+  schedule:
+    - cron: '0 2 * * 1,4'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-edifier-catalog
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install --no-cache-dir cryptography
+
+      - name: Sync online catalog
+        id: sync
+        env:
+          EDIFIER_SIGN_KEY: ${{ secrets.EDIFIER_SIGN_KEY }}
+          EDIFIER_AES_KEY: ${{ secrets.EDIFIER_AES_KEY }}
+          EDIFIER_AES_IV: ${{ secrets.EDIFIER_AES_IV }}
+        run: |
+          cp catalog/v1/products.json /tmp/baseline_products.json
+          python scripts/sync_edifier_catalog.py --catalog-dir catalog/v1 --summary-out /tmp/pr_body.md
+
+      - name: Validate catalog contracts
+        run: python scripts/validate_catalog.py --catalog-dir catalog/v1 --baseline /tmp/baseline_products.json
+
+      - name: Create or update Pull Request
+        if: steps.sync.outputs.has_changes == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BRANCH="bot/sync-catalog"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add catalog/v1/products.json catalog/v1/series.json catalog/v1/manifest.json
+          git commit -m "chore(catalog): sync ${{ steps.sync.outputs.product_count }} products & ${{ steps.sync.outputs.series_count }} series"
+          git push -f origin "$BRANCH"
+
+          EXISTING=$(gh pr list --head "$BRANCH" --state open --json number -q '.[0].number')
+          if [ -n "$EXISTING" ]; then
+            gh pr edit "$EXISTING" \
+              --title "chore(catalog): sync Edifier device catalog (${{ steps.sync.outputs.product_count }} models)" \
+              --body-file /tmp/pr_body.md
+          else
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "chore(catalog): sync Edifier device catalog (${{ steps.sync.outputs.product_count }} models)" \
+              --body-file /tmp/pr_body.md
+          fi
