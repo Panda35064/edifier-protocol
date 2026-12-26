@@ -1,0 +1,1144 @@
+{
+  "source_class": "Lcom/edifier/lib_edifier_device/bean/DeviceFunctionQueryResponse;",
+  "command_opcode": "0xEC 0xD8 (DeviceFunctionQuery)",
+  "max_byte_index_parsed": 31,
+  "total_mappings": 142,
+  "mappings": [
+    {
+      "min_len": null,
+      "byte_index": null,
+      "field": "isEmpty",
+      "type": "Z",
+      "expr": "bool[if-eqz on p[None]]",
+      "pc": "0x001f"
+    },
+    {
+      "min_len": 2,
+      "byte_index": 1,
+      "field": "batteryLevel",
+      "type": "I",
+      "expr": "(p[1]) & 0xFF",
+      "pc": "0x005e"
+    },
+    {
+      "min_len": 2,
+      "byte_index": 1,
+      "field": "batteryDisplayType",
+      "type": "Lcom/edifier/lib_edifier_device/bean/enum/BatteryDisplayType;",
+      "expr": "BatteryDisplayType$Companion.fromValue(p[1])",
+      "pc": "0x0068"
+    },
+    {
+      "min_len": 2,
+      "byte_index": 1,
+      "field": "isSupportShowBattery",
+      "type": "Z",
+      "expr": "bool[if-ne on BatteryDisplayType$Companion.fromValue(p[1])]",
+      "pc": "0x0078"
+    },
+    {
+      "min_len": 3,
+      "byte_index": 2,
+      "field": "isSupportGetBluetoothName",
+      "type": "Z",
+      "expr": "p[2] bit 0",
+      "pc": "0x0084"
+    },
+    {
+      "min_len": 4,
+      "byte_index": 3,
+      "field": "bluetoothRenameType",
+      "type": "Lcom/edifier/lib_edifier_device/bean/enum/BluetoothRenameType;",
+      "expr": "BluetoothRenameType$Companion.fromValue((p[3]) & 0xFF)",
+      "pc": "0x0094"
+    },
+    {
+      "min_len": 5,
+      "byte_index": 4,
+      "field": "isSupportGetBluetoothMac",
+      "type": "Z",
+      "expr": "bool[if-ne on p[4] bit 0]",
+      "pc": "0x00a5"
+    },
+    {
+      "min_len": 5,
+      "byte_index": 4,
+      "field": "isSupportGetCMEI",
+      "type": "Z",
+      "expr": "bool[if-ne on p[4] bit 1]",
+      "pc": "0x00b0"
+    },
+    {
+      "min_len": 6,
+      "byte_index": 5,
+      "field": "isSupportGetDeviceVersion",
+      "type": "Z",
+      "expr": "p[5] bit 0",
+      "pc": "0x00bc"
+    },
+    {
+      "min_len": 7,
+      "byte_index": 6,
+      "field": "isSupportDisconnectA2dp",
+      "type": "Z",
+      "expr": "p[6] bit 0",
+      "pc": "0x00c8"
+    },
+    {
+      "min_len": 8,
+      "byte_index": 7,
+      "field": "isSupportRepair",
+      "type": "Z",
+      "expr": "p[7] bit 0",
+      "pc": "0x00d5"
+    },
+    {
+      "min_len": 9,
+      "byte_index": 8,
+      "field": "isSupportAutoShutdownWithoutAudioInput",
+      "type": "Z",
+      "expr": "p[8] bit 0",
+      "pc": "0x00e2"
+    },
+    {
+      "min_len": 10,
+      "byte_index": 9,
+      "field": "timerShutdownGroupIndex",
+      "type": "I",
+      "expr": "(p[9]) & 0xFF",
+      "pc": "0x00ed"
+    },
+    {
+      "min_len": 10,
+      "byte_index": 9,
+      "field": "isSupportTimerShutdown",
+      "type": "Z",
+      "expr": "bool[if-lez on (p[9]) & 0xFF]",
+      "pc": "0x00f4"
+    },
+    {
+      "min_len": 11,
+      "byte_index": 10,
+      "field": "isSupportShutdown",
+      "type": "Z",
+      "expr": "p[10] bit 0",
+      "pc": "0x0101"
+    },
+    {
+      "min_len": 12,
+      "byte_index": 11,
+      "field": "isSupportShowManual",
+      "type": "Z",
+      "expr": "p[11] bit 0",
+      "pc": "0x010e"
+    },
+    {
+      "min_len": 13,
+      "byte_index": 12,
+      "field": "isSupportAndroidSppOta",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[12]) & 0x01]",
+      "pc": "0x011e"
+    },
+    {
+      "min_len": 13,
+      "byte_index": 12,
+      "field": "isSupportAndroidBleOta",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[12]) >> 1) & 0x01]",
+      "pc": "0x0128"
+    },
+    {
+      "min_len": 13,
+      "byte_index": 12,
+      "field": "isSupportIosMfiOta",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[12]) >> 2) & 0x01]",
+      "pc": "0x0132"
+    },
+    {
+      "min_len": 13,
+      "byte_index": 12,
+      "field": "isSupportIosBleOta",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[12]) >> 3) & 0x01]",
+      "pc": "0x013c"
+    },
+    {
+      "min_len": 13,
+      "byte_index": 12,
+      "field": "isSupportShareMe",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[12]) >> 4) & 0x01]",
+      "pc": "0x0146"
+    },
+    {
+      "min_len": 13,
+      "byte_index": 12,
+      "field": "isSupportTapReset",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[12]) >> 5) & 0x01]",
+      "pc": "0x0150"
+    },
+    {
+      "min_len": 13,
+      "byte_index": 12,
+      "field": "isSupportStepCount",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[12]) >> 6) & 0x01]",
+      "pc": "0x015a"
+    },
+    {
+      "min_len": 13,
+      "byte_index": 12,
+      "field": "isSupportVoiceCtrlSwitch",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[12]) >> 7) & 0x01]",
+      "pc": "0x0163"
+    },
+    {
+      "min_len": 14,
+      "byte_index": 13,
+      "field": "eqGroupIndex",
+      "type": "I",
+      "expr": "(p[13]) & 0xFF",
+      "pc": "0x016e"
+    },
+    {
+      "min_len": 15,
+      "byte_index": 14,
+      "field": "skin",
+      "type": "I",
+      "expr": "(p[14]) & 0xFF",
+      "pc": "0x0177"
+    },
+    {
+      "min_len": 16,
+      "byte_index": 15,
+      "field": "isSupportOnShake",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[15]) & 0x01]",
+      "pc": "0x0187"
+    },
+    {
+      "min_len": 16,
+      "byte_index": 15,
+      "field": "isSupportOffShake",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[15]) >> 1) & 0x01]",
+      "pc": "0x0191"
+    },
+    {
+      "min_len": 16,
+      "byte_index": 15,
+      "field": "isSupportCallShake",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[15]) >> 2) & 0x01]",
+      "pc": "0x019b"
+    },
+    {
+      "min_len": 16,
+      "byte_index": 15,
+      "field": "isSupportWxShake",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[15]) >> 3) & 0x01]",
+      "pc": "0x01a5"
+    },
+    {
+      "min_len": 16,
+      "byte_index": 15,
+      "field": "isSupportShake",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[15]) >> 7) & 0x01]",
+      "pc": "0x01ae"
+    },
+    {
+      "min_len": 17,
+      "byte_index": 16,
+      "field": "tap",
+      "type": "I",
+      "expr": "(p[16]) & 0xFF",
+      "pc": "0x01b9"
+    },
+    {
+      "min_len": 18,
+      "byte_index": 17,
+      "field": "isSupportLedSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[17]) & 0x01]",
+      "pc": "0x01c9"
+    },
+    {
+      "min_len": 18,
+      "byte_index": 17,
+      "field": "isSupportBeepSwitchSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[17]) >> 1) & 0x01]",
+      "pc": "0x01d3"
+    },
+    {
+      "min_len": 18,
+      "byte_index": 17,
+      "field": "isSupportInEarDetectionSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[17]) >> 2) & 0x01]",
+      "pc": "0x01dd"
+    },
+    {
+      "min_len": 18,
+      "byte_index": 17,
+      "field": "isSupportTapSensitiveSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[17]) >> 3) & 0x01]",
+      "pc": "0x01e7"
+    },
+    {
+      "min_len": 18,
+      "byte_index": 17,
+      "field": "isSupportBeepVolumeSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[17]) >> 4) & 0x01]",
+      "pc": "0x01f1"
+    },
+    {
+      "min_len": 18,
+      "byte_index": 17,
+      "field": "isSupportDeviceResetSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[17]) >> 5) & 0x01]",
+      "pc": "0x01fb"
+    },
+    {
+      "min_len": 18,
+      "byte_index": 17,
+      "field": "isSupportScene",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[17]) >> 6) & 0x01]",
+      "pc": "0x0205"
+    },
+    {
+      "min_len": 18,
+      "byte_index": 17,
+      "field": "isSupportShowBoxBattery",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[17]) >> 7) & 0x01]",
+      "pc": "0x020e"
+    },
+    {
+      "min_len": 19,
+      "byte_index": 18,
+      "field": "isSupportWearingFitDetection",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[18]) & 0x01]",
+      "pc": "0x021e"
+    },
+    {
+      "min_len": 19,
+      "byte_index": 18,
+      "field": "isSupportLHDC",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[18]) >> 1) & 0x01]",
+      "pc": "0x0228"
+    },
+    {
+      "min_len": 19,
+      "byte_index": 18,
+      "field": "isSupportLDAC",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[18]) >> 2) & 0x01]",
+      "pc": "0x0232"
+    },
+    {
+      "min_len": 19,
+      "byte_index": 18,
+      "field": "isSupportEarmuffsSwitch",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[18]) >> 3) & 0x01]",
+      "pc": "0x023c"
+    },
+    {
+      "min_len": 19,
+      "byte_index": 18,
+      "field": "isSupportAntiWindNoiseSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[18]) >> 4) & 0x01]",
+      "pc": "0x0246"
+    },
+    {
+      "min_len": 19,
+      "byte_index": 18,
+      "field": "isSupportDeviceAirLeakDetection",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[18]) >> 5) & 0x01]",
+      "pc": "0x0250"
+    },
+    {
+      "min_len": 19,
+      "byte_index": 18,
+      "field": "isSupportClearPairingRecord",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[18]) >> 6) & 0x01]",
+      "pc": "0x025a"
+    },
+    {
+      "min_len": 19,
+      "byte_index": 18,
+      "field": "isSupportLightColorSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[18]) >> 7) & 0x01]",
+      "pc": "0x0263"
+    },
+    {
+      "min_len": 20,
+      "byte_index": 19,
+      "field": "isSupportInputSourceSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[19]) & 0x01]",
+      "pc": "0x0273"
+    },
+    {
+      "min_len": 20,
+      "byte_index": 19,
+      "field": "isSupportVolumeSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[19]) >> 1) & 0x01]",
+      "pc": "0x027d"
+    },
+    {
+      "min_len": 20,
+      "byte_index": 19,
+      "field": "isSupportSnapdragonSound",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[19]) >> 2) & 0x01]",
+      "pc": "0x0287"
+    },
+    {
+      "min_len": 20,
+      "byte_index": 19,
+      "field": "isSupportAmbientLightTimerOffSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[19]) >> 3) & 0x01]",
+      "pc": "0x0291"
+    },
+    {
+      "min_len": 20,
+      "byte_index": 19,
+      "field": "isSupportMusicInfoCtrl",
+      "type": "Z",
+      "expr": "bool[if-eq on ((p[19]) >> 4) & 0x01]",
+      "pc": "0x029b"
+    },
+    {
+      "min_len": 20,
+      "byte_index": 19,
+      "field": "isSupportPressSensation",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[19]) >> 5) & 0x01]",
+      "pc": "0x02a5"
+    },
+    {
+      "min_len": 20,
+      "byte_index": 19,
+      "field": "isSupportTouchSensation",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[19]) >> 6) & 0x01]",
+      "pc": "0x02af"
+    },
+    {
+      "min_len": 20,
+      "byte_index": 19,
+      "field": "isSupportAmbientLight",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[19]) >> 7) & 0x01]",
+      "pc": "0x02b8"
+    },
+    {
+      "min_len": 21,
+      "byte_index": 20,
+      "field": "isSupportSoundSpace",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[20]) & 0x01]",
+      "pc": "0x02c8"
+    },
+    {
+      "min_len": 21,
+      "byte_index": 20,
+      "field": "isSupportBeepBuiltinSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[20]) >> 1) & 0x01]",
+      "pc": "0x02d2"
+    },
+    {
+      "min_len": 21,
+      "byte_index": 20,
+      "field": "isSupportHiResWireless",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[20]) >> 2) & 0x01]",
+      "pc": "0x02dc"
+    },
+    {
+      "min_len": 21,
+      "byte_index": 20,
+      "field": "isSupportTapSensation",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[20]) >> 3) & 0x01]",
+      "pc": "0x02e6"
+    },
+    {
+      "min_len": 21,
+      "byte_index": 20,
+      "field": "isSupportHearingProtection",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[20]) >> 4) & 0x01]",
+      "pc": "0x02f0"
+    },
+    {
+      "min_len": 21,
+      "byte_index": 20,
+      "field": "isSupportTimeSyncTimestamp",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[20]) >> 5) & 0x01]",
+      "pc": "0x02fa"
+    },
+    {
+      "min_len": 21,
+      "byte_index": 20,
+      "field": "isSupportRecovery",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[20]) >> 6) & 0x01]",
+      "pc": "0x0304"
+    },
+    {
+      "min_len": 21,
+      "byte_index": 20,
+      "field": "isSupportMultiConnection",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[20]) >> 7) & 0x01]",
+      "pc": "0x030d"
+    },
+    {
+      "min_len": 22,
+      "byte_index": 21,
+      "field": "isSupportTimeCalibration",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[21]) & 0x01]",
+      "pc": "0x031f"
+    },
+    {
+      "min_len": 22,
+      "byte_index": 21,
+      "field": "isSupportFastCharge",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[21]) >> 1) & 0x01]",
+      "pc": "0x0329"
+    },
+    {
+      "min_len": 22,
+      "byte_index": 21,
+      "field": "isSupportDenoiseMode",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[21]) >> 2) & 0x01]",
+      "pc": "0x0333"
+    },
+    {
+      "min_len": 22,
+      "byte_index": 21,
+      "field": "isSupportStudy",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[21]) >> 3) & 0x01]",
+      "pc": "0x033d"
+    },
+    {
+      "min_len": 22,
+      "byte_index": 21,
+      "field": "isSupportSmartLight",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[21]) >> 4) & 0x01]",
+      "pc": "0x0347"
+    },
+    {
+      "min_len": 22,
+      "byte_index": 21,
+      "field": "isSupportMultiBeep",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[21]) >> 5) & 0x01]",
+      "pc": "0x0351"
+    },
+    {
+      "min_len": 22,
+      "byte_index": 21,
+      "field": "isSupportDataUpload",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[21]) >> 6) & 0x01]",
+      "pc": "0x035b"
+    },
+    {
+      "min_len": 22,
+      "byte_index": 21,
+      "field": "isSupportLightSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[21]) >> 7) & 0x01]",
+      "pc": "0x0364"
+    },
+    {
+      "min_len": 23,
+      "byte_index": 22,
+      "field": "isSupportHdAudioCodec",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[22]) & 0x01]",
+      "pc": "0x0376"
+    },
+    {
+      "min_len": 23,
+      "byte_index": 22,
+      "field": "isSupportPickupAudioLight",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[22]) >> 1) & 0x01]",
+      "pc": "0x0380"
+    },
+    {
+      "min_len": 23,
+      "byte_index": 22,
+      "field": "isSupportEarphoneRecord",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[22]) >> 2) & 0x01]",
+      "pc": "0x038a"
+    },
+    {
+      "min_len": 23,
+      "byte_index": 22,
+      "field": "isSupportQqSq",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[22]) >> 3) & 0x01]",
+      "pc": "0x0394"
+    },
+    {
+      "min_len": 23,
+      "byte_index": 22,
+      "field": "isSupportBesDfuUpgrade",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[22]) >> 4) & 0x01]",
+      "pc": "0x039e"
+    },
+    {
+      "min_len": 23,
+      "byte_index": 22,
+      "field": "isSupportHealthyTip",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[22]) >> 5) & 0x01]",
+      "pc": "0x03a8"
+    },
+    {
+      "min_len": 23,
+      "byte_index": 22,
+      "field": "isSupportBluetoothPairRecord",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[22]) >> 6) & 0x01]",
+      "pc": "0x03b2"
+    },
+    {
+      "min_len": 23,
+      "byte_index": 22,
+      "field": "isSupportLHDC192",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[22]) >> 7) & 0x01]",
+      "pc": "0x03bb"
+    },
+    {
+      "min_len": 24,
+      "byte_index": 23,
+      "field": "isSupportSavingPowerMode",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[23]) & 0x01]",
+      "pc": "0x03cd"
+    },
+    {
+      "min_len": 24,
+      "byte_index": 23,
+      "field": "isSupportMic",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[23]) >> 1) & 0x01]",
+      "pc": "0x03d7"
+    },
+    {
+      "min_len": 24,
+      "byte_index": 23,
+      "field": "isSupportTwsPairing",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[23]) >> 2) & 0x01]",
+      "pc": "0x03e1"
+    },
+    {
+      "min_len": 24,
+      "byte_index": 23,
+      "field": "isSupportHeartRateDetection",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[23]) >> 3) & 0x01]",
+      "pc": "0x03eb"
+    },
+    {
+      "min_len": 24,
+      "byte_index": 23,
+      "field": "isSupportHiResWired",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[23]) >> 4) & 0x01]",
+      "pc": "0x03f5"
+    },
+    {
+      "min_len": 24,
+      "byte_index": 23,
+      "field": "isSupportWearingSealDetection",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[23]) >> 5) & 0x01]",
+      "pc": "0x03ff"
+    },
+    {
+      "min_len": 24,
+      "byte_index": 23,
+      "field": "isSupportBeepLanguage",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[23]) >> 6) & 0x01]",
+      "pc": "0x0409"
+    },
+    {
+      "min_len": 24,
+      "byte_index": 23,
+      "field": "isSupportSoundTrackSetting",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[23]) >> 7) & 0x01]",
+      "pc": "0x0412"
+    },
+    {
+      "min_len": 25,
+      "byte_index": 24,
+      "field": "beepLanguage",
+      "type": "Lcom/edifier/lib_edifier_device/bean/enum/FirmwarePromptToneLanguageType;",
+      "expr": "FirmwarePromptToneLanguageType$Companion.fromValue((p[24]) & 0xFF)",
+      "pc": "0x0425"
+    },
+    {
+      "min_len": 26,
+      "byte_index": 25,
+      "field": "isSupportDongle",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[25]) & 0x01]",
+      "pc": "0x0437"
+    },
+    {
+      "min_len": 26,
+      "byte_index": 25,
+      "field": "isSupportBassSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[25]) >> 1) & 0x01]",
+      "pc": "0x0441"
+    },
+    {
+      "min_len": 26,
+      "byte_index": 25,
+      "field": "isSupportEarphoneInoutDetection",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[25]) >> 2) & 0x01]",
+      "pc": "0x044b"
+    },
+    {
+      "min_len": 26,
+      "byte_index": 25,
+      "field": "isSupportBloodOxygenDetection",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[25]) >> 3) & 0x01]",
+      "pc": "0x0455"
+    },
+    {
+      "min_len": 26,
+      "byte_index": 25,
+      "field": "isSupportEqTips",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[25]) >> 4) & 0x01]",
+      "pc": "0x045f"
+    },
+    {
+      "min_len": 26,
+      "byte_index": 25,
+      "field": "isSupportTextTransport",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[25]) >> 5) & 0x01]",
+      "pc": "0x0469"
+    },
+    {
+      "min_len": 26,
+      "byte_index": 25,
+      "field": "isSupportSmartNoTakeOff",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[25]) >> 6) & 0x01]",
+      "pc": "0x0473"
+    },
+    {
+      "min_len": 26,
+      "byte_index": 25,
+      "field": "isSupportScreenSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[25]) >> 7) & 0x01]",
+      "pc": "0x047c"
+    },
+    {
+      "min_len": 26,
+      "byte_index": 25,
+      "field": "isSupportDeviceCustomFile",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[25]) >> 7) & 0x01]",
+      "pc": "0x047e"
+    },
+    {
+      "min_len": 27,
+      "byte_index": 26,
+      "field": "isSupportHwaRes",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[26]) & 0x01]",
+      "pc": "0x0490"
+    },
+    {
+      "min_len": 27,
+      "byte_index": 26,
+      "field": "isSupportAiChatByPhoneRecord",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[26]) >> 1) & 0x01]",
+      "pc": "0x049a"
+    },
+    {
+      "min_len": 27,
+      "byte_index": 26,
+      "field": "isSupportBoxBle",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[26]) >> 2) & 0x01]",
+      "pc": "0x04a4"
+    },
+    {
+      "min_len": 27,
+      "byte_index": 26,
+      "field": "isSupportTimeSyncYearMonthDayHourMinSec",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[26]) >> 3) & 0x01]",
+      "pc": "0x04ae"
+    },
+    {
+      "min_len": 27,
+      "byte_index": 26,
+      "field": "isSupportAiChatByEarphoneRecord",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[26]) >> 4) & 0x01]",
+      "pc": "0x04b8"
+    },
+    {
+      "min_len": 27,
+      "byte_index": 26,
+      "field": "isSupportPowerOnVolumeMemory",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[26]) >> 5) & 0x01]",
+      "pc": "0x04c2"
+    },
+    {
+      "min_len": 27,
+      "byte_index": 26,
+      "field": "isSupportTfSetting",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[26]) >> 6) & 0x01]",
+      "pc": "0x04cc"
+    },
+    {
+      "min_len": 27,
+      "byte_index": 26,
+      "field": "isSupportPickupAudioMicSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[26]) >> 7) & 0x01]",
+      "pc": "0x04d5"
+    },
+    {
+      "min_len": 28,
+      "byte_index": 27,
+      "field": "isSupportPowerOnOffSync",
+      "type": "Z",
+      "expr": "bool[if-ne on p[27] bit 0]",
+      "pc": "0x04e9"
+    },
+    {
+      "min_len": 28,
+      "byte_index": 27,
+      "field": "isSupportBodySensingCtrl",
+      "type": "Z",
+      "expr": "p[27] bit 1",
+      "pc": "0x04ef"
+    },
+    {
+      "min_len": 28,
+      "byte_index": 27,
+      "field": "isSupportWifiPairNet",
+      "type": "Z",
+      "expr": "p[27] bit 2",
+      "pc": "0x04f5"
+    },
+    {
+      "min_len": 28,
+      "byte_index": 27,
+      "field": "isSupportScreenCustomUpload",
+      "type": "Z",
+      "expr": "p[27] bit 3",
+      "pc": "0x04fb"
+    },
+    {
+      "min_len": 28,
+      "byte_index": 27,
+      "field": "isSupportHdAudioCodecIos",
+      "type": "Z",
+      "expr": "p[27] bit 4",
+      "pc": "0x0501"
+    },
+    {
+      "min_len": 28,
+      "byte_index": 27,
+      "field": "isSupportAiCoachAuth",
+      "type": "Z",
+      "expr": "p[27] bit 5",
+      "pc": "0x0507"
+    },
+    {
+      "min_len": 28,
+      "byte_index": 27,
+      "field": "isSupportHeartRateWarning",
+      "type": "Z",
+      "expr": "p[27] bit 6",
+      "pc": "0x050d"
+    },
+    {
+      "min_len": 28,
+      "byte_index": 27,
+      "field": "isSupportEqCompensationDetection",
+      "type": "Z",
+      "expr": "p[27] bit 7",
+      "pc": "0x0513"
+    },
+    {
+      "min_len": 29,
+      "byte_index": 28,
+      "field": "isSupportDevHeartbeat",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[28]) & 0x01]",
+      "pc": "0x0525"
+    },
+    {
+      "min_len": 29,
+      "byte_index": 28,
+      "field": "isSupportBluetoothPairBlacklist",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[28]) >> 1) & 0x01]",
+      "pc": "0x052f"
+    },
+    {
+      "min_len": 29,
+      "byte_index": 28,
+      "field": "isSupportInEarMonitor",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[28]) >> 2) & 0x01]",
+      "pc": "0x0539"
+    },
+    {
+      "min_len": 29,
+      "byte_index": 28,
+      "field": "isSupportEarphoneScreenSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[28]) >> 3) & 0x01]",
+      "pc": "0x0543"
+    },
+    {
+      "min_len": 29,
+      "byte_index": 28,
+      "field": "isSupportBassOutput",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[28]) >> 4) & 0x01]",
+      "pc": "0x054d"
+    },
+    {
+      "min_len": 29,
+      "byte_index": 28,
+      "field": "isSupportMicSensitiveSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[28]) >> 5) & 0x01]",
+      "pc": "0x0557"
+    },
+    {
+      "min_len": 29,
+      "byte_index": 28,
+      "field": "isSupportPowerSavingSettings",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[28]) >> 6) & 0x01]",
+      "pc": "0x0561"
+    },
+    {
+      "min_len": 29,
+      "byte_index": 28,
+      "field": "isSupportMeetingRecordNc",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[28]) >> 7) & 0x01]",
+      "pc": "0x056a"
+    },
+    {
+      "min_len": 30,
+      "byte_index": 29,
+      "field": "isSupportHotNews",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[29]) & 0x01]",
+      "pc": "0x057c"
+    },
+    {
+      "min_len": 30,
+      "byte_index": 29,
+      "field": "isSupportOta3MultiSendSingleReceive",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[29]) >> 1) & 0x01]",
+      "pc": "0x0586"
+    },
+    {
+      "min_len": 30,
+      "byte_index": 29,
+      "field": "isSupportAiSettingQuery",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[29]) >> 2) & 0x01]",
+      "pc": "0x0590"
+    },
+    {
+      "min_len": 30,
+      "byte_index": 29,
+      "field": "isHideTranslationDoubleTapPopup",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[29]) >> 3) & 0x01]",
+      "pc": "0x059a"
+    },
+    {
+      "min_len": 30,
+      "byte_index": 29,
+      "field": "isSupportVitalSigns",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[29]) >> 4) & 0x01]",
+      "pc": "0x05a4"
+    },
+    {
+      "min_len": 30,
+      "byte_index": 29,
+      "field": "isSupportDolbyAudio",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[29]) >> 5) & 0x01]",
+      "pc": "0x05ae"
+    },
+    {
+      "min_len": 30,
+      "byte_index": 29,
+      "field": "isDeviceStateQueryByCmdF2",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[29]) >> 6) & 0x01]",
+      "pc": "0x05b8"
+    },
+    {
+      "min_len": 30,
+      "byte_index": 29,
+      "field": "isSupportLoudness",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[29]) >> 7) & 0x01]",
+      "pc": "0x05c1"
+    },
+    {
+      "min_len": 31,
+      "byte_index": 30,
+      "field": "isSupportDeviceAuthorization",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[30]) & 0x01]",
+      "pc": "0x05d3"
+    },
+    {
+      "min_len": 31,
+      "byte_index": 30,
+      "field": "isSupportLearningFunction",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[30]) >> 1) & 0x01]",
+      "pc": "0x05dd"
+    },
+    {
+      "min_len": 31,
+      "byte_index": 30,
+      "field": "isSupportGestureLearning",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[30]) >> 2) & 0x01]",
+      "pc": "0x05e7"
+    },
+    {
+      "min_len": 31,
+      "byte_index": 30,
+      "field": "isSupportButtonCommandTriggerConfig",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[30]) >> 3) & 0x01]",
+      "pc": "0x05f1"
+    },
+    {
+      "min_len": 31,
+      "byte_index": 30,
+      "field": "isSupportStandbyScreensaverAnimationSwitch",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[30]) >> 4) & 0x01]",
+      "pc": "0x05fb"
+    },
+    {
+      "min_len": 31,
+      "byte_index": 30,
+      "field": "isSupportWakeUpBoot",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[30]) >> 5) & 0x01]",
+      "pc": "0x0605"
+    },
+    {
+      "min_len": 31,
+      "byte_index": 30,
+      "field": "isSupportWearingCalibration",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[30]) >> 6) & 0x01]",
+      "pc": "0x060f"
+    },
+    {
+      "min_len": 31,
+      "byte_index": 30,
+      "field": "isSceneDolbyFlagRequired",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[30]) >> 7) & 0x01]",
+      "pc": "0x0618"
+    },
+    {
+      "min_len": 32,
+      "byte_index": 31,
+      "field": "isSupportMicSoundEffect",
+      "type": "Z",
+      "expr": "bool[if-ne on (p[31]) & 0x01]",
+      "pc": "0x062a"
+    },
+    {
+      "min_len": 32,
+      "byte_index": 31,
+      "field": "isSupportWifiSpeakerSong",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[31]) >> 1) & 0x01]",
+      "pc": "0x0634"
+    },
+    {
+      "min_len": 32,
+      "byte_index": 31,
+      "field": "isSupportVirtualSound",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[31]) >> 2) & 0x01]",
+      "pc": "0x063e"
+    },
+    {
+      "min_len": 32,
+      "byte_index": 31,
+      "field": "isOtaBootModeRequired",
+      "type": "Z",
+      "expr": "bool[if-ne on ((p[31]) >> 3) & 0x01]",
+      "pc": "0x0645"
+    }
+  ]
+}

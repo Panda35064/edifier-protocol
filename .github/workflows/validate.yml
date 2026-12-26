@@ -1,0 +1,29 @@
+name: Validate Catalog Contracts
+
+on:
+  pull_request:
+    paths:
+      - 'catalog/v1/**'
+      - 'scripts/validate_catalog.py'
+  push:
+    branches:
+      - main
+    paths:
+      - 'catalog/v1/**'
+      - 'scripts/validate_catalog.py'
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate catalog/v1 contracts
+        run: python scripts/validate_catalog.py --catalog-dir catalog/v1
